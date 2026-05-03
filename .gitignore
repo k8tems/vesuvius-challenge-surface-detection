@@ -8,4 +8,10 @@ wheels/
 
 # Virtual environments
 .venv
+
+# project specific stuff
 dataset/
+eda/
+.ipynb_checkpoints
+*.ipynb
+*.csv
