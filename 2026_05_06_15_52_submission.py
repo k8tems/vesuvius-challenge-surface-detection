@@ -27,6 +27,13 @@ def ls(x):
 
 # %%
 COMPETITION_ROOT = 'dataset/competition'
+TRAIN_VAL_SPLIT_RATIO = 0.8
+BS = 16
+NUM_WORKERS = 0
+MODEL_NAME = "resnet18"
+IN_CHANNELS = 1
+N_CLASSES = 2
+LR = 1e-3
 
 # %%
 competition_root = Path(COMPETITION_ROOT)
