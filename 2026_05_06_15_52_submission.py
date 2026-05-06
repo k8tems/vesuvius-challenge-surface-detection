@@ -53,6 +53,12 @@ tfms = A.Compose([
 ])
 
 # %%
+scan_ids = sorted(int(x.stem) for x in train_images_root.glob('*.tif'))
+split = int(len(scan_ids) * TRAIN_VAL_SPLIT_RATIO)
+train_scan_ids, valid_scan_ids = scan_ids[:split], scan_ids[split:]
+len(train_scan_ids), len(valid_scan_ids), len(scan_ids)
+
+# %% editable=true slideshow={"slide_type": ""}
 import torch
 from torch.utils.data import Dataset
 from albumentations.core.composition import BaseCompose
@@ -63,11 +69,6 @@ class Simple2DDataset(Dataset):
         self.transform = transform
         self.images_root = images_root
         self.labels_root = labels_root
-
-    @classmethod
-    def create(cls, images_root, labels_root, transform):
-        scan_ids = sorted(int(x.stem) for x in images_root.glob('*.tif'))
-        return cls(scan_ids, images_root, labels_root, transform)
     
     def __len__(self):
         return len(self.scan_ids)
@@ -93,7 +94,8 @@ class Simple2DDataset(Dataset):
         out['scan_id'] = torch.tensor(scan_id)  # これはTensorにする必要がある？確か学習中にエラーが起こるよね
         return out
 
-train_ds = Simple2DDataset.create(train_images_root, train_labels_root, tfms)
+train_ds = Simple2DDataset(train_scan_ids, train_images_root, train_labels_root, tfms)
+val_ds = Simple2DDataset(valid_scan_ids, train_images_root, train_labels_root, tfms)
 
 test_idx = 30
 data = train_ds[test_idx]
@@ -103,7 +105,7 @@ assert(type(lbl) == torch.Tensor)
 assert np.isclose(img.mean(), 0.0, atol=1e-6)
 assert np.isclose(img.std(), 1.0, atol=1e-6)
 
-assert len(train_ds) >= 700
+assert len(train_ds) >= 100
 
 import matplotlib.pyplot as plt
 fig, axes = plt.subplots(ncols=2)
@@ -112,6 +114,27 @@ fig, axes = plt.subplots(ncols=2)
 print(f'scan_id: {data["scan_id"]}')
 axes[0].imshow(img[0])  # img := 1x320x320
 axes[1].imshow(lbl);
+
+# %%
+from torch.utils.data import DataLoader
+
+train_dataloader = DataLoader(
+    train_ds,
+    batch_size=BS,
+    shuffle=True,
+    num_workers=NUM_WORKERS,
+    drop_last=False,
+)
+val_dataloader = DataLoader(
+    val_ds,
+    batch_size=BS,
+    shuffle=False,
+    num_workers=NUM_WORKERS,
+    drop_last=False,
+)
+
+batch = next(iter(train_dataloader))
+batch["image"].shape, batch["mask"].shape
 
 # %%
 import segmentation_models_pytorch as smp
