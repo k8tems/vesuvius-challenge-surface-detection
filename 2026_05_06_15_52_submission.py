@@ -143,7 +143,7 @@ model = smp.Unet(
     encoder_name="resnet18",
     encoder_weights=None,
     in_channels=1,
-    classes=1,
+    classes=2,
     activation=None,
 )
 
@@ -151,3 +151,78 @@ model = smp.Unet(
 X = img.float().unsqueeze(0)  # 1x1x320x320
 logits = model(X)
 logits.shape
+
+# %%
+import gc
+import pytorch_lightning as pl
+import torch.nn.functional as F
+
+
+# %%
+class PLModel(pl.LightningModule):
+    def __init__(self, model_name, in_channels, n_classes, learning_rate):
+        super().__init__()
+        self.save_hyperparameters()
+        
+        self.backbone = smp.Unet(
+            encoder_name=self.hparams.model_name,
+            encoder_weights=None,
+            in_channels=self.hparams.in_channels,
+            classes=self.hparams.n_classes,
+            activation=None,  # TODO
+        )
+
+    def forward(self, images):
+        return self.backbone(images)
+
+    def _step(self, batch, batch_idx):
+        images = batch["image"].float()
+        labels = batch["mask"].long()
+
+        logits = self(images)
+        loss = F.cross_entropy(logits, labels)
+
+        # softmaxをしても値の大小に変化は無いのでいらない
+        # ここではlogitsの最大値から予測値を出す
+        preds = torch.argmax(logits, dim=1)
+        acc = (preds == labels).float().mean()
+
+        return preds, acc, loss
+    
+    def training_step(self, batch, batch_idx):
+        preds, acc, loss = self._step(batch, batch_idx)
+        self.log("train_loss", loss, on_step=True, on_epoch=True, prog_bar=True)
+        self.log("train_acc", acc, on_step=True, on_epoch=True, prog_bar=True)
+        return loss
+        
+    def validation_step(self, batch, batch_idx):
+        preds, acc, loss = self._step(batch, batch_idx)
+        self.log("val_loss", loss, on_step=False, on_epoch=True, prog_bar=True)
+        self.log("val_acc", acc, on_step=False, on_epoch=True, prog_bar=True)
+        return preds
+        
+    def configure_optimizers(self):
+        optimizer = torch.optim.AdamW(self.parameters(), lr=self.hparams.learning_rate)
+        return {"optimizer": optimizer}
+
+gc.collect()
+
+pl_model = PLModel(
+    model_name=MODEL_NAME, in_channels=IN_CHANNELS, 
+    n_classes=N_CLASSES, learning_rate=LR)
+
+num_params = sum(p.numel() for p in model.parameters())
+print("model params:", f"{num_params/(1000**2):.2f} M")
+
+if torch.cuda.is_available():
+    torch.cuda.empty_cache()
+    model.cuda()
+
+# %%
+batch = next(iter(train_dataloader))
+
+# %%
+pl_model.training_step(batch, 0)
+
+# %%
+pl_model.validation_step(batch, 0)
