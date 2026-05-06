@@ -158,12 +158,13 @@ val_dataloader = DataLoader(
 
 # %%
 import gc
-import pytorch_lightning as pl
 import torch.nn.functional as F
 import segmentation_models_pytorch as smp
+import pytorch_lightning as pl
+from pytorch_lightning import Trainer
 
 
-# %%
+# %% editable=true slideshow={"slide_type": ""}
 class PLModel(pl.LightningModule):
     def __init__(self, model_name, in_channels, n_classes, learning_rate):
         super().__init__()
@@ -222,12 +223,19 @@ print("model params:", f"{num_params/(1000**2):.2f} M")
 if torch.cuda.is_available():
     torch.cuda.empty_cache()
     model.cuda()
+else:
+    print('[WARNING] cuda is not available!')
 
 # %%
-batch = next(iter(train_dataloader))
-
-# %%
-pl_model.training_step(batch, 0)
-
-# %%
-pl_model.validation_step(batch, 0)
+trainer = Trainer(
+    # logger=wandb_logger,
+    # callbacks=[model_checkpoint, early_stopping],
+    max_epochs=N_EPOCHS,
+    accelerator='auto',
+    devices='auto',
+    precision='16-mixed',  # Use mixed precision for faster training
+    log_every_n_steps=10,
+    enable_checkpointing=True,
+    deterministic=True,
+)
+trainer.fit(model, train_dataloader, val_dataloader)
