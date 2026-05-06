@@ -105,3 +105,19 @@ fig, axes = plt.subplots(ncols=2)
 print(f'scan_id: {data["scan_id"]}')
 axes[0].imshow(img[0])  # img := 1x320x320
 axes[1].imshow(lbl);
+
+# %%
+import segmentation_models_pytorch as smp
+
+model = smp.Unet(
+    encoder_name="resnet18",
+    encoder_weights=None,
+    in_channels=1,
+    classes=1,
+    activation=None,
+)
+
+# %%
+X = img.float().unsqueeze(0)  # 1x1x320x320
+logits = model(X)
+logits.shape
