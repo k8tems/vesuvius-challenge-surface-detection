@@ -63,7 +63,7 @@ class Simple2DDataset(Dataset):
         return cls(scan_ids, images_root, labels_root, transform)
     
     def __len__(self):
-        return len(self.df)
+        return len(self.scan_ids)
         
     def __getitem__(self, idx):
         """
@@ -95,6 +95,8 @@ img, lbl = data['image'], data['mask']
 assert(type(lbl) == torch.Tensor)
 assert np.isclose(img.mean(), 0.0, atol=1e-6)
 assert np.isclose(img.std(), 1.0, atol=1e-6)
+
+assert len(train_ds) >= 700
 
 import matplotlib.pyplot as plt
 fig, axes = plt.subplots(ncols=2)
