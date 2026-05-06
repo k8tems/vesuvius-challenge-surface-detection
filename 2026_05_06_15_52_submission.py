@@ -34,6 +34,8 @@ MODEL_NAME = "resnet18"
 IN_CHANNELS = 1
 N_CLASSES = 2
 LR = 1e-3
+N_EPOCHS = 1
+UNLABELED_TO_BACKGROUND = True
 
 # %%
 competition_root = Path(COMPETITION_ROOT)
@@ -80,12 +82,13 @@ from torch.utils.data import Dataset
 from albumentations.core.composition import BaseCompose
 
 class Simple2DDataset(Dataset):
-    def __init__(self, scan_ids: list, images_root: Path, labels_root: Path, transform: BaseCompose, fixed_z: int = -1):
+    def __init__(self, scan_ids: list, images_root: Path, labels_root: Path, transform: BaseCompose, unlabeled_to_background: bool, fixed_z: int = -1):
         self.scan_ids = scan_ids
         self.transform = transform
         self.images_root = images_root
         self.labels_root = labels_root
         self.fixed_z = fixed_z
+        self.unlabeled_to_background = unlabeled_to_background
     
     def __len__(self):
         return len(self.scan_ids)
@@ -99,7 +102,8 @@ class Simple2DDataset(Dataset):
         lbl_3d = tiff.imread(self.labels_root / f'{scan_id}.tif')
         
         # convert unlabeled(2) to 1
-        lbl_3d[lbl_3d == 2] = 0
+        if self.unlabeled_to_background:
+            lbl_3d[lbl_3d == 2] = 0
         
         z = random.randint(0, img_3d.shape[0]-1) if self.fixed_z < 0 else self.fixed_z
         img = img_3d[z]
@@ -111,8 +115,8 @@ class Simple2DDataset(Dataset):
         out['scan_id'] = torch.tensor(scan_id)  # これはTensorにする必要がある？確か学習中にエラーが起こるよね
         return out
 
-train_ds = Simple2DDataset(train_scan_ids, train_images_root, train_labels_root, tfms)
-val_ds = Simple2DDataset(valid_scan_ids, train_images_root, train_labels_root, tfms)
+train_ds = Simple2DDataset(train_scan_ids, train_images_root, train_labels_root, tfms, unlabeled_to_background=UNLABELED_TO_BACKGROUND)
+val_ds = Simple2DDataset(valid_scan_ids, train_images_root, train_labels_root, tfms, unlabeled_to_background=UNLABELED_TO_BACKGROUND)
 
 test_idx = 30
 data = train_ds[test_idx]
