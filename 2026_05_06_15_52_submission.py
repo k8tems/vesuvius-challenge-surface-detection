@@ -122,6 +122,8 @@ test_idx = 30
 data = train_ds[test_idx]
 img, lbl = data['image'], data['mask']
 
+print('label types:', lbl.unique(), 'conversion flag:', UNLABELED_TO_BACKGROUND)
+
 assert(type(lbl) == torch.Tensor)
 assert np.isclose(img.mean(), 0.0, atol=1e-6)
 assert np.isclose(img.std(), 1.0, atol=1e-6)
