@@ -133,29 +133,11 @@ val_dataloader = DataLoader(
     drop_last=False,
 )
 
-batch = next(iter(train_dataloader))
-batch["image"].shape, batch["mask"].shape
-
-# %%
-import segmentation_models_pytorch as smp
-
-model = smp.Unet(
-    encoder_name="resnet18",
-    encoder_weights=None,
-    in_channels=1,
-    classes=2,
-    activation=None,
-)
-
-# %%
-X = img.float().unsqueeze(0)  # 1x1x320x320
-logits = model(X)
-logits.shape
-
 # %%
 import gc
 import pytorch_lightning as pl
 import torch.nn.functional as F
+import segmentation_models_pytorch as smp
 
 
 # %%
