@@ -40,7 +40,7 @@ competition_root = Path(COMPETITION_ROOT)
 train_images_root = competition_root / 'train_images'
 train_labels_root = competition_root / 'train_labels'
 
-# %%
+# %% editable=true slideshow={"slide_type": ""}
 import albumentations as A
 from albumentations.pytorch import ToTensorV2
 
@@ -49,7 +49,23 @@ tfms = A.Compose([
     A.Normalize(
         normalization="image"
     ),
-    ToTensorV2()
+    """
+    # shape distribution of train_images
+    (320, 320, 320)    738
+    (256, 256, 256)     47
+    (384, 384, 384)      1
+
+    - 今回は320^2に画像をリサイズする
+    - 元々320^3の画像を同じサイズにリサイズした時、目視で変化が無いのを確認済み
+    - 256^3の画像は全部320にアップスケールされるので、ディテールの損失は多分無い
+    - 1件だけある384^3はダウンスケールされるけど我慢する、差が小さいし
+    
+    [TODO]
+    テストデータのshapeの分布はどんな感じだろう？
+    random splitと仮定したら似たような分布で350^3が過半数といったところか
+    """
+    A.Resize(height=320, width=320),
+    ToTensorV2(),
 ])
 
 # %%
