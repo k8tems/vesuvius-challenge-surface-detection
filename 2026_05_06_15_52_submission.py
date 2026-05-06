@@ -64,11 +64,12 @@ from torch.utils.data import Dataset
 from albumentations.core.composition import BaseCompose
 
 class Simple2DDataset(Dataset):
-    def __init__(self, scan_ids: list, images_root: Path, labels_root: Path, transform: BaseCompose):
+    def __init__(self, scan_ids: list, images_root: Path, labels_root: Path, transform: BaseCompose, fixed_z: int = -1):
         self.scan_ids = scan_ids
         self.transform = transform
         self.images_root = images_root
         self.labels_root = labels_root
+        self.fixed_z = fixed_z
     
     def __len__(self):
         return len(self.scan_ids)
@@ -84,7 +85,7 @@ class Simple2DDataset(Dataset):
         # convert unlabeled(2) to 1
         lbl_3d[lbl_3d == 2] = 0
         
-        z = random.randint(0, img_3d.shape[0]-1)
+        z = random.randint(0, img_3d.shape[0]-1) if self.fixed_z < 0 else self.fixed_z
         img = img_3d[z]
         lbl = lbl_3d[z]
 
