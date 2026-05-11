@@ -21,5 +21,5 @@
 
 ## 重要な注意点
 
-**KAGGLE_SUBMISSION_2D.IPYNB は Kaggle の versioning system と同期されている notebook なので、絶対に編集しないこと。**
+**kaggle_submission_2d.ipynb は Kaggle の versioning system と同期されている notebook なので、絶対に編集しないこと。**
 該当NBの変更はkaggleのnotebook環境で直接行う。
