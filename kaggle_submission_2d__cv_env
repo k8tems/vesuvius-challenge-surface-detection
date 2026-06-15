@@ -3,19 +3,19 @@
   {
    "cell_type": "code",
    "execution_count": 1,
-   "id": "1d866536",
+   "id": "f2620147",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:47:33.647578Z",
-     "iopub.status.busy": "2026-06-15T00:47:33.646801Z",
-     "iopub.status.idle": "2026-06-15T00:47:33.656134Z",
-     "shell.execute_reply": "2026-06-15T00:47:33.655321Z"
+     "iopub.execute_input": "2026-06-15T02:03:41.995463Z",
+     "iopub.status.busy": "2026-06-15T02:03:41.995106Z",
+     "iopub.status.idle": "2026-06-15T02:03:42.003811Z",
+     "shell.execute_reply": "2026-06-15T02:03:42.003054Z"
     },
     "papermill": {
-     "duration": 0.084147,
-     "end_time": "2026-06-15T00:47:33.657389",
+     "duration": 0.084454,
+     "end_time": "2026-06-15T02:03:42.005094",
      "exception": false,
-     "start_time": "2026-06-15T00:47:33.573242",
+     "start_time": "2026-06-15T02:03:41.920640",
      "status": "completed"
     },
     "tags": []
@@ -80,23 +80,23 @@
   {
    "cell_type": "code",
    "execution_count": 2,
-   "id": "aaad22d6",
+   "id": "79f898c5",
    "metadata": {
     "collapsed": true,
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:47:33.799324Z",
-     "iopub.status.busy": "2026-06-15T00:47:33.798857Z",
-     "iopub.status.idle": "2026-06-15T00:47:37.243807Z",
-     "shell.execute_reply": "2026-06-15T00:47:37.242943Z"
+     "iopub.execute_input": "2026-06-15T02:03:42.143933Z",
+     "iopub.status.busy": "2026-06-15T02:03:42.143390Z",
+     "iopub.status.idle": "2026-06-15T02:03:45.560480Z",
+     "shell.execute_reply": "2026-06-15T02:03:45.559516Z"
     },
     "jupyter": {
      "outputs_hidden": true
     },
     "papermill": {
-     "duration": 3.517054,
-     "end_time": "2026-06-15T00:47:37.245156",
+     "duration": 3.486883,
+     "end_time": "2026-06-15T02:03:45.561788",
      "exception": false,
-     "start_time": "2026-06-15T00:47:33.728102",
+     "start_time": "2026-06-15T02:03:42.074905",
      "status": "completed"
     },
     "tags": []
@@ -160,8 +160,8 @@
       "Requirement already satisfied: urllib3<3,>=1.21.1 in /usr/local/lib/python3.11/dist-packages (from requests->huggingface-hub>=0.24->segmentation_models_pytorch==0.5.0) (2.5.0)\r\n",
       "Requirement already satisfied: certifi>=2017.4.17 in /usr/local/lib/python3.11/dist-packages (from requests->huggingface-hub>=0.24->segmentation_models_pytorch==0.5.0) (2025.10.5)\r\n",
       "Requirement already satisfied: intel-cmplr-lib-ur==2024.2.0 in /usr/local/lib/python3.11/dist-packages (from intel-openmp<2026,>=2024->mkl->numpy->tifffile==2025.6.11) (2024.2.0)\r\n",
-      "CPU times: user 54.4 ms, sys: 14.9 ms, total: 69.4 ms\n",
-      "Wall time: 3.44 s\n"
+      "CPU times: user 43.4 ms, sys: 12.8 ms, total: 56.2 ms\n",
+      "Wall time: 3.41 s\n"
      ]
     }
    ],
@@ -182,19 +182,19 @@
   {
    "cell_type": "code",
    "execution_count": 3,
-   "id": "ad7e04bc",
+   "id": "bb223886",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:47:37.388042Z",
-     "iopub.status.busy": "2026-06-15T00:47:37.387318Z",
-     "iopub.status.idle": "2026-06-15T00:48:29.310284Z",
-     "shell.execute_reply": "2026-06-15T00:48:29.309660Z"
+     "iopub.execute_input": "2026-06-15T02:03:45.701203Z",
+     "iopub.status.busy": "2026-06-15T02:03:45.700810Z",
+     "iopub.status.idle": "2026-06-15T02:04:37.333706Z",
+     "shell.execute_reply": "2026-06-15T02:04:37.333071Z"
     },
     "papermill": {
-     "duration": 51.995857,
-     "end_time": "2026-06-15T00:48:29.311735",
+     "duration": 51.704091,
+     "end_time": "2026-06-15T02:04:37.335178",
      "exception": false,
-     "start_time": "2026-06-15T00:47:37.315878",
+     "start_time": "2026-06-15T02:03:45.631087",
      "status": "completed"
     },
     "tags": []
@@ -239,19 +239,19 @@
   {
    "cell_type": "code",
    "execution_count": 4,
-   "id": "472fc63d",
+   "id": "67152c19",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:48:29.452849Z",
-     "iopub.status.busy": "2026-06-15T00:48:29.452088Z",
-     "iopub.status.idle": "2026-06-15T00:48:29.465503Z",
-     "shell.execute_reply": "2026-06-15T00:48:29.464833Z"
+     "iopub.execute_input": "2026-06-15T02:04:37.480580Z",
+     "iopub.status.busy": "2026-06-15T02:04:37.480335Z",
+     "iopub.status.idle": "2026-06-15T02:04:37.492652Z",
+     "shell.execute_reply": "2026-06-15T02:04:37.492054Z"
     },
     "papermill": {
-     "duration": 0.084486,
-     "end_time": "2026-06-15T00:48:29.466795",
+     "duration": 0.084899,
+     "end_time": "2026-06-15T02:04:37.493807",
      "exception": false,
-     "start_time": "2026-06-15T00:48:29.382309",
+     "start_time": "2026-06-15T02:04:37.408908",
      "status": "completed"
     },
     "tags": []
@@ -282,19 +282,19 @@
   {
    "cell_type": "code",
    "execution_count": 5,
-   "id": "708447f5",
+   "id": "ebe27876",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:48:29.608603Z",
-     "iopub.status.busy": "2026-06-15T00:48:29.608044Z",
-     "iopub.status.idle": "2026-06-15T00:48:29.612228Z",
-     "shell.execute_reply": "2026-06-15T00:48:29.611617Z"
+     "iopub.execute_input": "2026-06-15T02:04:37.637562Z",
+     "iopub.status.busy": "2026-06-15T02:04:37.636928Z",
+     "iopub.status.idle": "2026-06-15T02:04:37.641480Z",
+     "shell.execute_reply": "2026-06-15T02:04:37.640735Z"
     },
     "papermill": {
-     "duration": 0.076581,
-     "end_time": "2026-06-15T00:48:29.613348",
+     "duration": 0.077965,
+     "end_time": "2026-06-15T02:04:37.642632",
      "exception": false,
-     "start_time": "2026-06-15T00:48:29.536767",
+     "start_time": "2026-06-15T02:04:37.564667",
      "status": "completed"
     },
     "tags": []
@@ -312,19 +312,19 @@
   {
    "cell_type": "code",
    "execution_count": 6,
-   "id": "109ce273",
+   "id": "0d7e379d",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:48:29.753324Z",
-     "iopub.status.busy": "2026-06-15T00:48:29.752819Z",
-     "iopub.status.idle": "2026-06-15T00:48:29.763681Z",
-     "shell.execute_reply": "2026-06-15T00:48:29.762909Z"
+     "iopub.execute_input": "2026-06-15T02:04:37.796849Z",
+     "iopub.status.busy": "2026-06-15T02:04:37.796583Z",
+     "iopub.status.idle": "2026-06-15T02:04:37.811731Z",
+     "shell.execute_reply": "2026-06-15T02:04:37.811103Z"
     },
     "papermill": {
-     "duration": 0.082924,
-     "end_time": "2026-06-15T00:48:29.764937",
+     "duration": 0.094587,
+     "end_time": "2026-06-15T02:04:37.812759",
      "exception": false,
-     "start_time": "2026-06-15T00:48:29.682013",
+     "start_time": "2026-06-15T02:04:37.718172",
      "status": "completed"
     },
     "tags": []
@@ -350,19 +350,19 @@
   {
    "cell_type": "code",
    "execution_count": 7,
-   "id": "7683de7c",
+   "id": "8670f247",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:48:29.906464Z",
-     "iopub.status.busy": "2026-06-15T00:48:29.905792Z",
-     "iopub.status.idle": "2026-06-15T00:48:29.909747Z",
-     "shell.execute_reply": "2026-06-15T00:48:29.909104Z"
+     "iopub.execute_input": "2026-06-15T02:04:37.965469Z",
+     "iopub.status.busy": "2026-06-15T02:04:37.965209Z",
+     "iopub.status.idle": "2026-06-15T02:04:37.969530Z",
+     "shell.execute_reply": "2026-06-15T02:04:37.968830Z"
     },
     "papermill": {
-     "duration": 0.075437,
-     "end_time": "2026-06-15T00:48:29.910881",
+     "duration": 0.08291,
+     "end_time": "2026-06-15T02:04:37.970711",
      "exception": false,
-     "start_time": "2026-06-15T00:48:29.835444",
+     "start_time": "2026-06-15T02:04:37.887801",
      "status": "completed"
     },
     "tags": []
@@ -375,19 +375,19 @@
   {
    "cell_type": "code",
    "execution_count": 8,
-   "id": "f8c3a831",
+   "id": "b0e7154e",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:48:30.053818Z",
-     "iopub.status.busy": "2026-06-15T00:48:30.053388Z",
-     "iopub.status.idle": "2026-06-15T00:48:30.107067Z",
-     "shell.execute_reply": "2026-06-15T00:48:30.106321Z"
+     "iopub.execute_input": "2026-06-15T02:04:38.137969Z",
+     "iopub.status.busy": "2026-06-15T02:04:38.137374Z",
+     "iopub.status.idle": "2026-06-15T02:04:38.200242Z",
+     "shell.execute_reply": "2026-06-15T02:04:38.199247Z"
     },
     "papermill": {
-     "duration": 0.12706,
-     "end_time": "2026-06-15T00:48:30.108276",
+     "duration": 0.145001,
+     "end_time": "2026-06-15T02:04:38.201719",
      "exception": false,
-     "start_time": "2026-06-15T00:48:29.981216",
+     "start_time": "2026-06-15T02:04:38.056718",
      "status": "completed"
     },
     "tags": []
@@ -465,19 +465,19 @@
   {
    "cell_type": "code",
    "execution_count": 9,
-   "id": "f05e82f3",
+   "id": "311f8ee6",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:48:30.250111Z",
-     "iopub.status.busy": "2026-06-15T00:48:30.249720Z",
-     "iopub.status.idle": "2026-06-15T00:48:30.258634Z",
-     "shell.execute_reply": "2026-06-15T00:48:30.257997Z"
+     "iopub.execute_input": "2026-06-15T02:04:38.357540Z",
+     "iopub.status.busy": "2026-06-15T02:04:38.356971Z",
+     "iopub.status.idle": "2026-06-15T02:04:38.365827Z",
+     "shell.execute_reply": "2026-06-15T02:04:38.364978Z"
     },
     "papermill": {
-     "duration": 0.079809,
-     "end_time": "2026-06-15T00:48:30.259796",
+     "duration": 0.081523,
+     "end_time": "2026-06-15T02:04:38.366978",
      "exception": false,
-     "start_time": "2026-06-15T00:48:30.179987",
+     "start_time": "2026-06-15T02:04:38.285455",
      "status": "completed"
     },
     "tags": []
@@ -508,19 +508,19 @@
   {
    "cell_type": "code",
    "execution_count": 10,
-   "id": "76f20a37",
+   "id": "572039d3",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:48:30.400819Z",
-     "iopub.status.busy": "2026-06-15T00:48:30.400125Z",
-     "iopub.status.idle": "2026-06-15T00:48:30.434115Z",
-     "shell.execute_reply": "2026-06-15T00:48:30.433481Z"
+     "iopub.execute_input": "2026-06-15T02:04:38.508989Z",
+     "iopub.status.busy": "2026-06-15T02:04:38.508486Z",
+     "iopub.status.idle": "2026-06-15T02:04:38.649766Z",
+     "shell.execute_reply": "2026-06-15T02:04:38.649048Z"
     },
     "papermill": {
-     "duration": 0.10529,
-     "end_time": "2026-06-15T00:48:30.435520",
+     "duration": 0.213553,
+     "end_time": "2026-06-15T02:04:38.651208",
      "exception": false,
-     "start_time": "2026-06-15T00:48:30.330230",
+     "start_time": "2026-06-15T02:04:38.437655",
      "status": "completed"
     },
     "tags": []
@@ -541,19 +541,19 @@
   {
    "cell_type": "code",
    "execution_count": 11,
-   "id": "54d1c27f",
+   "id": "b09f4a08",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:48:30.580484Z",
-     "iopub.status.busy": "2026-06-15T00:48:30.580046Z",
-     "iopub.status.idle": "2026-06-15T00:50:06.309891Z",
-     "shell.execute_reply": "2026-06-15T00:50:06.309142Z"
+     "iopub.execute_input": "2026-06-15T02:04:38.815124Z",
+     "iopub.status.busy": "2026-06-15T02:04:38.814336Z",
+     "iopub.status.idle": "2026-06-15T02:06:18.341115Z",
+     "shell.execute_reply": "2026-06-15T02:06:18.340314Z"
     },
     "papermill": {
-     "duration": 95.877629,
-     "end_time": "2026-06-15T00:50:06.384839",
+     "duration": 99.6806,
+     "end_time": "2026-06-15T02:06:18.413620",
      "exception": false,
-     "start_time": "2026-06-15T00:48:30.507210",
+     "start_time": "2026-06-15T02:04:38.733020",
      "status": "completed"
     },
     "tags": []
@@ -617,24 +617,24 @@
      "text": [
       "  Running command Checking if build backend supports build_editable\n",
       "  Running command Preparing editable metadata (pyproject.toml)\n",
-      "  [06/15/26 00:48:41] WARNING  toml section missing       pyproject_reading.py:215\n",
+      "  [06/15/26 02:04:53] WARNING  toml section missing       pyproject_reading.py:215\n",
       "                               PosixPath('pyproject.toml'\n",
       "                               ) does not contain a\n",
       "                               tool.setuptools_scm\n",
       "                               section\n",
       "  running dist_info\n",
-      "  creating /tmp/pip-modern-metadata-99ryisxf/topometrics_3d.egg-info\n",
-      "  writing /tmp/pip-modern-metadata-99ryisxf/topometrics_3d.egg-info/PKG-INFO\n",
-      "  writing dependency_links to /tmp/pip-modern-metadata-99ryisxf/topometrics_3d.egg-info/dependency_links.txt\n",
-      "  writing requirements to /tmp/pip-modern-metadata-99ryisxf/topometrics_3d.egg-info/requires.txt\n",
-      "  writing top-level names to /tmp/pip-modern-metadata-99ryisxf/topometrics_3d.egg-info/top_level.txt\n",
-      "  writing manifest file '/tmp/pip-modern-metadata-99ryisxf/topometrics_3d.egg-info/SOURCES.txt'\n",
-      "  [06/15/26 00:48:42] ERROR    listing git files failed - pretending     git.py:26\n",
+      "  creating /tmp/pip-modern-metadata-bl2hze7t/topometrics_3d.egg-info\n",
+      "  writing /tmp/pip-modern-metadata-bl2hze7t/topometrics_3d.egg-info/PKG-INFO\n",
+      "  writing dependency_links to /tmp/pip-modern-metadata-bl2hze7t/topometrics_3d.egg-info/dependency_links.txt\n",
+      "  writing requirements to /tmp/pip-modern-metadata-bl2hze7t/topometrics_3d.egg-info/requires.txt\n",
+      "  writing top-level names to /tmp/pip-modern-metadata-bl2hze7t/topometrics_3d.egg-info/top_level.txt\n",
+      "  writing manifest file '/tmp/pip-modern-metadata-bl2hze7t/topometrics_3d.egg-info/SOURCES.txt'\n",
+      "  [06/15/26 02:04:54] ERROR    listing git files failed - pretending     git.py:26\n",
       "                               there aren't any\n",
-      "  reading manifest file '/tmp/pip-modern-metadata-99ryisxf/topometrics_3d.egg-info/SOURCES.txt'\n",
+      "  reading manifest file '/tmp/pip-modern-metadata-bl2hze7t/topometrics_3d.egg-info/SOURCES.txt'\n",
       "  adding license file 'LICENSE'\n",
-      "  writing manifest file '/tmp/pip-modern-metadata-99ryisxf/topometrics_3d.egg-info/SOURCES.txt'\n",
-      "  creating '/tmp/pip-modern-metadata-99ryisxf/topometrics_3d-0.1.0.dist-info'\n"
+      "  writing manifest file '/tmp/pip-modern-metadata-bl2hze7t/topometrics_3d.egg-info/SOURCES.txt'\n",
+      "  creating '/tmp/pip-modern-metadata-bl2hze7t/topometrics_3d-0.1.0.dist-info'\n"
      ]
     },
     {
@@ -651,38 +651,38 @@
      "output_type": "stream",
      "text": [
       "  Running command Building editable for topometrics-3d (pyproject.toml)\n",
-      "  [06/15/26 00:48:42] WARNING  toml section missing       pyproject_reading.py:215\n",
+      "  [06/15/26 02:04:55] WARNING  toml section missing       pyproject_reading.py:215\n",
       "                               PosixPath('pyproject.toml'\n",
       "                               ) does not contain a\n",
       "                               tool.setuptools_scm\n",
       "                               section\n",
       "  running editable_wheel\n",
-      "  creating /tmp/pip-wheel-huz25k71/.tmp-s0ayuws8/topometrics_3d.egg-info\n",
-      "  writing /tmp/pip-wheel-huz25k71/.tmp-s0ayuws8/topometrics_3d.egg-info/PKG-INFO\n",
-      "  writing dependency_links to /tmp/pip-wheel-huz25k71/.tmp-s0ayuws8/topometrics_3d.egg-info/dependency_links.txt\n",
-      "  writing requirements to /tmp/pip-wheel-huz25k71/.tmp-s0ayuws8/topometrics_3d.egg-info/requires.txt\n",
-      "  writing top-level names to /tmp/pip-wheel-huz25k71/.tmp-s0ayuws8/topometrics_3d.egg-info/top_level.txt\n",
-      "  writing manifest file '/tmp/pip-wheel-huz25k71/.tmp-s0ayuws8/topometrics_3d.egg-info/SOURCES.txt'\n",
-      "  [06/15/26 00:48:43] ERROR    listing git files failed - pretending     git.py:26\n",
-      "                               there aren't any\n",
-      "  reading manifest file '/tmp/pip-wheel-huz25k71/.tmp-s0ayuws8/topometrics_3d.egg-info/SOURCES.txt'\n",
-      "  adding license file 'LICENSE'\n",
-      "  writing manifest file '/tmp/pip-wheel-huz25k71/.tmp-s0ayuws8/topometrics_3d.egg-info/SOURCES.txt'\n",
-      "  creating '/tmp/pip-wheel-huz25k71/.tmp-s0ayuws8/topometrics_3d-0.1.0.dist-info'\n",
-      "  creating /tmp/pip-wheel-huz25k71/.tmp-s0ayuws8/topometrics_3d-0.1.0.dist-info/WHEEL\n",
-      "  running build_py\n",
-      "  running egg_info\n",
-      "  creating /tmp/tmpvedta8l_.build-temp/topometrics_3d.egg-info\n",
-      "  writing /tmp/tmpvedta8l_.build-temp/topometrics_3d.egg-info/PKG-INFO\n",
-      "  writing dependency_links to /tmp/tmpvedta8l_.build-temp/topometrics_3d.egg-info/dependency_links.txt\n",
-      "  writing requirements to /tmp/tmpvedta8l_.build-temp/topometrics_3d.egg-info/requires.txt\n",
-      "  writing top-level names to /tmp/tmpvedta8l_.build-temp/topometrics_3d.egg-info/top_level.txt\n",
-      "  writing manifest file '/tmp/tmpvedta8l_.build-temp/topometrics_3d.egg-info/SOURCES.txt'\n",
+      "  creating /tmp/pip-wheel-ivu4wukw/.tmp-ua4dbq1_/topometrics_3d.egg-info\n",
+      "  writing /tmp/pip-wheel-ivu4wukw/.tmp-ua4dbq1_/topometrics_3d.egg-info/PKG-INFO\n",
+      "  writing dependency_links to /tmp/pip-wheel-ivu4wukw/.tmp-ua4dbq1_/topometrics_3d.egg-info/dependency_links.txt\n",
+      "  writing requirements to /tmp/pip-wheel-ivu4wukw/.tmp-ua4dbq1_/topometrics_3d.egg-info/requires.txt\n",
+      "  writing top-level names to /tmp/pip-wheel-ivu4wukw/.tmp-ua4dbq1_/topometrics_3d.egg-info/top_level.txt\n",
+      "  writing manifest file '/tmp/pip-wheel-ivu4wukw/.tmp-ua4dbq1_/topometrics_3d.egg-info/SOURCES.txt'\n",
       "                      ERROR    listing git files failed - pretending     git.py:26\n",
       "                               there aren't any\n",
-      "  reading manifest file '/tmp/tmpvedta8l_.build-temp/topometrics_3d.egg-info/SOURCES.txt'\n",
+      "  reading manifest file '/tmp/pip-wheel-ivu4wukw/.tmp-ua4dbq1_/topometrics_3d.egg-info/SOURCES.txt'\n",
       "  adding license file 'LICENSE'\n",
-      "  writing manifest file '/tmp/tmpvedta8l_.build-temp/topometrics_3d.egg-info/SOURCES.txt'\n",
+      "  writing manifest file '/tmp/pip-wheel-ivu4wukw/.tmp-ua4dbq1_/topometrics_3d.egg-info/SOURCES.txt'\n",
+      "  creating '/tmp/pip-wheel-ivu4wukw/.tmp-ua4dbq1_/topometrics_3d-0.1.0.dist-info'\n",
+      "  creating /tmp/pip-wheel-ivu4wukw/.tmp-ua4dbq1_/topometrics_3d-0.1.0.dist-info/WHEEL\n",
+      "  running build_py\n",
+      "  running egg_info\n",
+      "  creating /tmp/tmp8_dnrqa0.build-temp/topometrics_3d.egg-info\n",
+      "  writing /tmp/tmp8_dnrqa0.build-temp/topometrics_3d.egg-info/PKG-INFO\n",
+      "  writing dependency_links to /tmp/tmp8_dnrqa0.build-temp/topometrics_3d.egg-info/dependency_links.txt\n",
+      "  writing requirements to /tmp/tmp8_dnrqa0.build-temp/topometrics_3d.egg-info/requires.txt\n",
+      "  writing top-level names to /tmp/tmp8_dnrqa0.build-temp/topometrics_3d.egg-info/top_level.txt\n",
+      "  writing manifest file '/tmp/tmp8_dnrqa0.build-temp/topometrics_3d.egg-info/SOURCES.txt'\n",
+      "  [06/15/26 02:04:56] ERROR    listing git files failed - pretending     git.py:26\n",
+      "                               there aren't any\n",
+      "  reading manifest file '/tmp/tmp8_dnrqa0.build-temp/topometrics_3d.egg-info/SOURCES.txt'\n",
+      "  adding license file 'LICENSE'\n",
+      "  writing manifest file '/tmp/tmp8_dnrqa0.build-temp/topometrics_3d.egg-info/SOURCES.txt'\n",
       "\n",
       "          Editable install will be performed using .pth file to extend `sys.path` with:\n",
       "          ['src']\n",
@@ -691,7 +691,7 @@
       "  `packages.find.exclude/include` may have no effect.\n",
       "\n",
       "  adding '__editable__.topometrics_3d-0.1.0.pth'\n",
-      "  creating '/tmp/pip-wheel-huz25k71/.tmp-s0ayuws8/topometrics_3d-0.1.0-0.editable-py3-none-any.whl' and adding '/tmp/tmpcyfmryiitopometrics_3d-0.1.0-0.editable-py3-none-any.whl' to it\n",
+      "  creating '/tmp/pip-wheel-ivu4wukw/.tmp-ua4dbq1_/topometrics_3d-0.1.0-0.editable-py3-none-any.whl' and adding '/tmp/tmp8h9x6pbmtopometrics_3d-0.1.0-0.editable-py3-none-any.whl' to it\n",
       "  adding 'topometrics_3d-0.1.0.dist-info/LICENSE'\n",
       "  adding 'topometrics_3d-0.1.0.dist-info/METADATA'\n",
       "  adding 'topometrics_3d-0.1.0.dist-info/WHEEL'\n",
@@ -704,13 +704,13 @@
      "output_type": "stream",
      "text": [
       "  Building editable for topometrics-3d (pyproject.toml): finished with status 'done'\n",
-      "  Created wheel for topometrics-3d: filename=topometrics_3d-0.1.0-0.editable-py3-none-any.whl size=5624 sha256=b3d4037d933824e8bb24886ca01b5a122d612e96cb99ef1ee60f5c4c5f2da405\n",
-      "  Stored in directory: /tmp/pip-ephem-wheel-cache-kur7qjwo/wheels/da/12/e4/756f0fd56272636ced9acf73c299e9895ad131c823e714223e\n",
+      "  Created wheel for topometrics-3d: filename=topometrics_3d-0.1.0-0.editable-py3-none-any.whl size=5624 sha256=ac4e80285d82f50c4f66ea04a1da925c295120b42dddc0be6e9b9aabcb5fbc8f\n",
+      "  Stored in directory: /tmp/pip-ephem-wheel-cache-xs1wahku/wheels/da/12/e4/756f0fd56272636ced9acf73c299e9895ad131c823e714223e\n",
       "Successfully built topometrics-3d\n",
       "Installing collected packages: topometrics-3d\n",
       "Successfully installed topometrics-3d-0.1.0\n",
-      "CPU times: user 1min 7s, sys: 33.3 s, total: 1min 40s\n",
-      "Wall time: 1min 35s\n"
+      "CPU times: user 1min 7s, sys: 32.8 s, total: 1min 40s\n",
+      "Wall time: 1min 39s\n"
      ]
     },
     {
@@ -926,19 +926,19 @@
   {
    "cell_type": "code",
    "execution_count": 12,
-   "id": "5945ae1d",
+   "id": "60a35d9d",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:50:06.528104Z",
-     "iopub.status.busy": "2026-06-15T00:50:06.527601Z",
-     "iopub.status.idle": "2026-06-15T00:50:07.291264Z",
-     "shell.execute_reply": "2026-06-15T00:50:07.290608Z"
+     "iopub.execute_input": "2026-06-15T02:06:18.556215Z",
+     "iopub.status.busy": "2026-06-15T02:06:18.555617Z",
+     "iopub.status.idle": "2026-06-15T02:06:19.708684Z",
+     "shell.execute_reply": "2026-06-15T02:06:19.708052Z"
     },
     "papermill": {
-     "duration": 0.837673,
-     "end_time": "2026-06-15T00:50:07.292760",
+     "duration": 1.226187,
+     "end_time": "2026-06-15T02:06:19.709974",
      "exception": false,
-     "start_time": "2026-06-15T00:50:06.455087",
+     "start_time": "2026-06-15T02:06:18.483787",
      "status": "completed"
     },
     "tags": []
@@ -955,19 +955,19 @@
   {
    "cell_type": "code",
    "execution_count": 13,
-   "id": "96ee1046",
+   "id": "51545444",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:50:07.438054Z",
-     "iopub.status.busy": "2026-06-15T00:50:07.437403Z",
-     "iopub.status.idle": "2026-06-15T00:50:08.403488Z",
-     "shell.execute_reply": "2026-06-15T00:50:08.402301Z"
+     "iopub.execute_input": "2026-06-15T02:06:19.851323Z",
+     "iopub.status.busy": "2026-06-15T02:06:19.850401Z",
+     "iopub.status.idle": "2026-06-15T02:06:21.091369Z",
+     "shell.execute_reply": "2026-06-15T02:06:21.090575Z"
     },
     "papermill": {
-     "duration": 1.03884,
-     "end_time": "2026-06-15T00:50:08.405074",
+     "duration": 1.312751,
+     "end_time": "2026-06-15T02:06:21.092870",
      "exception": false,
-     "start_time": "2026-06-15T00:50:07.366234",
+     "start_time": "2026-06-15T02:06:19.780119",
      "status": "completed"
     },
     "tags": []
@@ -979,9 +979,9 @@
      "text": [
       "creating test images for debugging\n",
       "total 103840\r\n",
-      "32052 -rw-r--r-- 1 root root 32821210 Jun 15 00:50 1004283650.tif\r\n",
-      "16428 -rw-r--r-- 1 root root 16819802 Jun 15 00:50 11460685.tif\r\n",
-      "55360 -rw-r--r-- 1 root root 56686938 Jun 15 00:50 3866421231.tif\r\n"
+      "32052 -rw-r--r-- 1 root root 32821210 Jun 15 02:06 1004283650.tif\r\n",
+      "16428 -rw-r--r-- 1 root root 16819802 Jun 15 02:06 11460685.tif\r\n",
+      "55360 -rw-r--r-- 1 root root 56686938 Jun 15 02:06 3866421231.tif\r\n"
      ]
     }
    ],
@@ -999,19 +999,19 @@
   {
    "cell_type": "code",
    "execution_count": 14,
-   "id": "6a1099ed",
+   "id": "9bdc8b1d",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:50:08.547601Z",
-     "iopub.status.busy": "2026-06-15T00:50:08.546777Z",
-     "iopub.status.idle": "2026-06-15T00:50:08.562450Z",
-     "shell.execute_reply": "2026-06-15T00:50:08.561624Z"
+     "iopub.execute_input": "2026-06-15T02:06:21.235252Z",
+     "iopub.status.busy": "2026-06-15T02:06:21.234393Z",
+     "iopub.status.idle": "2026-06-15T02:06:21.249364Z",
+     "shell.execute_reply": "2026-06-15T02:06:21.248525Z"
     },
     "papermill": {
-     "duration": 0.088294,
-     "end_time": "2026-06-15T00:50:08.563620",
+     "duration": 0.087588,
+     "end_time": "2026-06-15T02:06:21.250524",
      "exception": false,
-     "start_time": "2026-06-15T00:50:08.475326",
+     "start_time": "2026-06-15T02:06:21.162936",
      "status": "completed"
     },
     "tags": []
@@ -1082,19 +1082,19 @@
   {
    "cell_type": "code",
    "execution_count": 15,
-   "id": "8177c15d",
+   "id": "f8496448",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:50:08.702700Z",
-     "iopub.status.busy": "2026-06-15T00:50:08.702412Z",
-     "iopub.status.idle": "2026-06-15T00:50:08.708135Z",
-     "shell.execute_reply": "2026-06-15T00:50:08.707228Z"
+     "iopub.execute_input": "2026-06-15T02:06:21.394730Z",
+     "iopub.status.busy": "2026-06-15T02:06:21.393842Z",
+     "iopub.status.idle": "2026-06-15T02:06:21.399632Z",
+     "shell.execute_reply": "2026-06-15T02:06:21.399080Z"
     },
     "papermill": {
-     "duration": 0.076405,
-     "end_time": "2026-06-15T00:50:08.709323",
+     "duration": 0.080179,
+     "end_time": "2026-06-15T02:06:21.400752",
      "exception": false,
-     "start_time": "2026-06-15T00:50:08.632918",
+     "start_time": "2026-06-15T02:06:21.320573",
      "status": "completed"
     },
     "tags": []
@@ -1112,13 +1112,13 @@
   },
   {
    "cell_type": "markdown",
-   "id": "9b082f2f",
+   "id": "638f188a",
    "metadata": {
     "papermill": {
-     "duration": 0.068471,
-     "end_time": "2026-06-15T00:50:08.847535",
+     "duration": 0.070449,
+     "end_time": "2026-06-15T02:06:21.542186",
      "exception": false,
-     "start_time": "2026-06-15T00:50:08.779064",
+     "start_time": "2026-06-15T02:06:21.471737",
      "status": "completed"
     },
     "tags": []
@@ -1130,19 +1130,19 @@
   {
    "cell_type": "code",
    "execution_count": 16,
-   "id": "0529bd4b",
+   "id": "7f3f4e89",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:50:08.988306Z",
-     "iopub.status.busy": "2026-06-15T00:50:08.988056Z",
-     "iopub.status.idle": "2026-06-15T00:50:09.018237Z",
-     "shell.execute_reply": "2026-06-15T00:50:09.016973Z"
+     "iopub.execute_input": "2026-06-15T02:06:21.682937Z",
+     "iopub.status.busy": "2026-06-15T02:06:21.682528Z",
+     "iopub.status.idle": "2026-06-15T02:06:21.715576Z",
+     "shell.execute_reply": "2026-06-15T02:06:21.714602Z"
     },
     "papermill": {
-     "duration": 0.102036,
-     "end_time": "2026-06-15T00:50:09.019562",
+     "duration": 0.104978,
+     "end_time": "2026-06-15T02:06:21.716686",
      "exception": false,
-     "start_time": "2026-06-15T00:50:08.917526",
+     "start_time": "2026-06-15T02:06:21.611708",
      "status": "completed"
     },
     "tags": []
@@ -1152,7 +1152,7 @@
      "name": "stderr",
      "output_type": "stream",
      "text": [
-      "/tmp/ipykernel_36/2725046138.py:7: SettingWithCopyWarning: \n",
+      "/tmp/ipykernel_37/2725046138.py:7: SettingWithCopyWarning: \n",
       "A value is trying to be set on a copy of a slice from a DataFrame.\n",
       "Try using .loc[row_indexer,col_indexer] = value instead\n",
       "\n",
@@ -1176,19 +1176,19 @@
   {
    "cell_type": "code",
    "execution_count": 17,
-   "id": "5dc55a11",
+   "id": "27807277",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:50:09.160644Z",
-     "iopub.status.busy": "2026-06-15T00:50:09.160219Z",
-     "iopub.status.idle": "2026-06-15T00:50:09.171946Z",
-     "shell.execute_reply": "2026-06-15T00:50:09.171341Z"
+     "iopub.execute_input": "2026-06-15T02:06:21.858056Z",
+     "iopub.status.busy": "2026-06-15T02:06:21.857149Z",
+     "iopub.status.idle": "2026-06-15T02:06:21.869613Z",
+     "shell.execute_reply": "2026-06-15T02:06:21.869070Z"
     },
     "papermill": {
-     "duration": 0.084257,
-     "end_time": "2026-06-15T00:50:09.173263",
+     "duration": 0.084264,
+     "end_time": "2026-06-15T02:06:21.870601",
      "exception": false,
-     "start_time": "2026-06-15T00:50:09.089006",
+     "start_time": "2026-06-15T02:06:21.786337",
      "status": "completed"
     },
     "tags": []
@@ -1214,19 +1214,19 @@
   {
    "cell_type": "code",
    "execution_count": 18,
-   "id": "c9d44cab",
+   "id": "d92ef1e4",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:50:09.315601Z",
-     "iopub.status.busy": "2026-06-15T00:50:09.314887Z",
-     "iopub.status.idle": "2026-06-15T00:50:09.323412Z",
-     "shell.execute_reply": "2026-06-15T00:50:09.322780Z"
+     "iopub.execute_input": "2026-06-15T02:06:22.011181Z",
+     "iopub.status.busy": "2026-06-15T02:06:22.010556Z",
+     "iopub.status.idle": "2026-06-15T02:06:22.018342Z",
+     "shell.execute_reply": "2026-06-15T02:06:22.017662Z"
     },
     "papermill": {
-     "duration": 0.080805,
-     "end_time": "2026-06-15T00:50:09.325115",
+     "duration": 0.079711,
+     "end_time": "2026-06-15T02:06:22.019508",
      "exception": false,
-     "start_time": "2026-06-15T00:50:09.244310",
+     "start_time": "2026-06-15T02:06:21.939797",
      "status": "completed"
     },
     "tags": []
@@ -1253,19 +1253,19 @@
   {
    "cell_type": "code",
    "execution_count": 19,
-   "id": "75034900",
+   "id": "ae3349bd",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:50:09.467100Z",
-     "iopub.status.busy": "2026-06-15T00:50:09.466559Z",
-     "iopub.status.idle": "2026-06-15T00:50:09.472571Z",
-     "shell.execute_reply": "2026-06-15T00:50:09.471919Z"
+     "iopub.execute_input": "2026-06-15T02:06:22.160533Z",
+     "iopub.status.busy": "2026-06-15T02:06:22.160293Z",
+     "iopub.status.idle": "2026-06-15T02:06:22.165697Z",
+     "shell.execute_reply": "2026-06-15T02:06:22.165096Z"
     },
     "papermill": {
-     "duration": 0.078155,
-     "end_time": "2026-06-15T00:50:09.473664",
+     "duration": 0.07662,
+     "end_time": "2026-06-15T02:06:22.166795",
      "exception": false,
-     "start_time": "2026-06-15T00:50:09.395509",
+     "start_time": "2026-06-15T02:06:22.090175",
      "status": "completed"
     },
     "tags": []
@@ -1291,19 +1291,19 @@
   {
    "cell_type": "code",
    "execution_count": 20,
-   "id": "53b22785",
+   "id": "3197b2b1",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:50:09.616612Z",
-     "iopub.status.busy": "2026-06-15T00:50:09.615893Z",
-     "iopub.status.idle": "2026-06-15T00:50:09.623556Z",
-     "shell.execute_reply": "2026-06-15T00:50:09.622928Z"
+     "iopub.execute_input": "2026-06-15T02:06:22.309090Z",
+     "iopub.status.busy": "2026-06-15T02:06:22.308152Z",
+     "iopub.status.idle": "2026-06-15T02:06:22.315727Z",
+     "shell.execute_reply": "2026-06-15T02:06:22.315092Z"
     },
     "papermill": {
-     "duration": 0.080467,
-     "end_time": "2026-06-15T00:50:09.624578",
+     "duration": 0.07957,
+     "end_time": "2026-06-15T02:06:22.316934",
      "exception": false,
-     "start_time": "2026-06-15T00:50:09.544111",
+     "start_time": "2026-06-15T02:06:22.237364",
      "status": "completed"
     },
     "tags": []
@@ -1329,19 +1329,19 @@
   {
    "cell_type": "code",
    "execution_count": 21,
-   "id": "62011883",
+   "id": "6e5af783",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:50:09.764674Z",
-     "iopub.status.busy": "2026-06-15T00:50:09.764156Z",
-     "iopub.status.idle": "2026-06-15T00:50:09.880767Z",
-     "shell.execute_reply": "2026-06-15T00:50:09.879798Z"
+     "iopub.execute_input": "2026-06-15T02:06:22.463974Z",
+     "iopub.status.busy": "2026-06-15T02:06:22.463277Z",
+     "iopub.status.idle": "2026-06-15T02:06:22.571402Z",
+     "shell.execute_reply": "2026-06-15T02:06:22.570480Z"
     },
     "papermill": {
-     "duration": 0.188378,
-     "end_time": "2026-06-15T00:50:09.881964",
+     "duration": 0.180573,
+     "end_time": "2026-06-15T02:06:22.572544",
      "exception": false,
-     "start_time": "2026-06-15T00:50:09.693586",
+     "start_time": "2026-06-15T02:06:22.391971",
      "status": "completed"
     },
     "tags": []
@@ -1353,8 +1353,8 @@
      "text": [
       "torch.Size([5, 320, 320]) 1878\n",
       "label types: tensor([0, 1, 2], dtype=torch.uint8)\n",
-      "CPU times: user 75.1 ms, sys: 14.2 ms, total: 89.3 ms\n",
-      "Wall time: 109 ms\n"
+      "CPU times: user 74.1 ms, sys: 15 ms, total: 89.2 ms\n",
+      "Wall time: 100 ms\n"
      ]
     }
    ],
@@ -1411,19 +1411,19 @@
   {
    "cell_type": "code",
    "execution_count": 22,
-   "id": "5176dcb4",
+   "id": "e641bd91",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:50:10.031498Z",
-     "iopub.status.busy": "2026-06-15T00:50:10.030957Z",
-     "iopub.status.idle": "2026-06-15T00:50:11.193954Z",
-     "shell.execute_reply": "2026-06-15T00:50:11.193200Z"
+     "iopub.execute_input": "2026-06-15T02:06:22.713416Z",
+     "iopub.status.busy": "2026-06-15T02:06:22.713164Z",
+     "iopub.status.idle": "2026-06-15T02:06:23.998020Z",
+     "shell.execute_reply": "2026-06-15T02:06:23.997096Z"
     },
     "papermill": {
-     "duration": 1.250927,
-     "end_time": "2026-06-15T00:50:11.208647",
+     "duration": 1.369439,
+     "end_time": "2026-06-15T02:06:24.012491",
      "exception": false,
-     "start_time": "2026-06-15T00:50:09.957720",
+     "start_time": "2026-06-15T02:06:22.643052",
      "status": "completed"
     },
     "tags": []
@@ -1476,19 +1476,19 @@
   {
    "cell_type": "code",
    "execution_count": 23,
-   "id": "23567ced",
+   "id": "0a6d6180",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:50:11.387713Z",
-     "iopub.status.busy": "2026-06-15T00:50:11.387271Z",
-     "iopub.status.idle": "2026-06-15T00:50:11.905859Z",
-     "shell.execute_reply": "2026-06-15T00:50:11.905151Z"
+     "iopub.execute_input": "2026-06-15T02:06:24.186959Z",
+     "iopub.status.busy": "2026-06-15T02:06:24.186389Z",
+     "iopub.status.idle": "2026-06-15T02:06:24.713738Z",
+     "shell.execute_reply": "2026-06-15T02:06:24.713086Z"
     },
     "papermill": {
-     "duration": 0.613756,
-     "end_time": "2026-06-15T00:50:11.910635",
+     "duration": 0.619448,
+     "end_time": "2026-06-15T02:06:24.718546",
      "exception": false,
-     "start_time": "2026-06-15T00:50:11.296879",
+     "start_time": "2026-06-15T02:06:24.099098",
      "status": "completed"
     },
     "tags": []
@@ -1568,13 +1568,13 @@
   },
   {
    "cell_type": "markdown",
-   "id": "d7955067",
+   "id": "a1ab3431",
    "metadata": {
     "papermill": {
-     "duration": 0.088401,
-     "end_time": "2026-06-15T00:50:12.090705",
+     "duration": 0.116686,
+     "end_time": "2026-06-15T02:06:24.925202",
      "exception": false,
-     "start_time": "2026-06-15T00:50:12.002304",
+     "start_time": "2026-06-15T02:06:24.808516",
      "status": "completed"
     },
     "tags": []
@@ -1586,19 +1586,19 @@
   {
    "cell_type": "code",
    "execution_count": 24,
-   "id": "581500b2",
+   "id": "3635e627",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:50:12.269994Z",
-     "iopub.status.busy": "2026-06-15T00:50:12.269154Z",
-     "iopub.status.idle": "2026-06-15T00:50:12.274450Z",
-     "shell.execute_reply": "2026-06-15T00:50:12.273640Z"
+     "iopub.execute_input": "2026-06-15T02:06:25.103864Z",
+     "iopub.status.busy": "2026-06-15T02:06:25.103206Z",
+     "iopub.status.idle": "2026-06-15T02:06:25.107639Z",
+     "shell.execute_reply": "2026-06-15T02:06:25.107081Z"
     },
     "papermill": {
-     "duration": 0.096442,
-     "end_time": "2026-06-15T00:50:12.275713",
+     "duration": 0.094636,
+     "end_time": "2026-06-15T02:06:25.108786",
      "exception": false,
-     "start_time": "2026-06-15T00:50:12.179271",
+     "start_time": "2026-06-15T02:06:25.014150",
      "status": "completed"
     },
     "tags": []
@@ -1624,19 +1624,19 @@
   {
    "cell_type": "code",
    "execution_count": 25,
-   "id": "8d5dcc39",
+   "id": "b4bb8b58",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:50:12.455500Z",
-     "iopub.status.busy": "2026-06-15T00:50:12.454862Z",
-     "iopub.status.idle": "2026-06-15T00:50:12.461527Z",
-     "shell.execute_reply": "2026-06-15T00:50:12.460815Z"
+     "iopub.execute_input": "2026-06-15T02:06:25.285883Z",
+     "iopub.status.busy": "2026-06-15T02:06:25.285216Z",
+     "iopub.status.idle": "2026-06-15T02:06:25.292263Z",
+     "shell.execute_reply": "2026-06-15T02:06:25.291434Z"
     },
     "papermill": {
-     "duration": 0.096524,
-     "end_time": "2026-06-15T00:50:12.462621",
+     "duration": 0.097131,
+     "end_time": "2026-06-15T02:06:25.293494",
      "exception": false,
-     "start_time": "2026-06-15T00:50:12.366097",
+     "start_time": "2026-06-15T02:06:25.196363",
      "status": "completed"
     },
     "tags": []
@@ -1681,20 +1681,20 @@
   {
    "cell_type": "code",
    "execution_count": 26,
-   "id": "f7371a84",
+   "id": "e807ee93",
    "metadata": {
     "editable": true,
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:50:12.639148Z",
-     "iopub.status.busy": "2026-06-15T00:50:12.638724Z",
-     "iopub.status.idle": "2026-06-15T00:50:13.425378Z",
-     "shell.execute_reply": "2026-06-15T00:50:13.424713Z"
+     "iopub.execute_input": "2026-06-15T02:06:25.475701Z",
+     "iopub.status.busy": "2026-06-15T02:06:25.475107Z",
+     "iopub.status.idle": "2026-06-15T02:06:26.260854Z",
+     "shell.execute_reply": "2026-06-15T02:06:26.260187Z"
     },
     "papermill": {
-     "duration": 0.876335,
-     "end_time": "2026-06-15T00:50:13.426673",
+     "duration": 0.879497,
+     "end_time": "2026-06-15T02:06:26.262108",
      "exception": false,
-     "start_time": "2026-06-15T00:50:12.550338",
+     "start_time": "2026-06-15T02:06:25.382611",
      "status": "completed"
     },
     "slideshow": {
@@ -1795,19 +1795,19 @@
   {
    "cell_type": "code",
    "execution_count": 27,
-   "id": "35efa675",
+   "id": "d3b9b57c",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:50:13.603061Z",
-     "iopub.status.busy": "2026-06-15T00:50:13.602679Z",
-     "iopub.status.idle": "2026-06-15T00:50:13.606020Z",
-     "shell.execute_reply": "2026-06-15T00:50:13.605403Z"
+     "iopub.execute_input": "2026-06-15T02:06:26.441214Z",
+     "iopub.status.busy": "2026-06-15T02:06:26.440799Z",
+     "iopub.status.idle": "2026-06-15T02:06:26.444527Z",
+     "shell.execute_reply": "2026-06-15T02:06:26.443668Z"
     },
     "papermill": {
-     "duration": 0.0926,
-     "end_time": "2026-06-15T00:50:13.607114",
+     "duration": 0.093741,
+     "end_time": "2026-06-15T02:06:26.445671",
      "exception": false,
-     "start_time": "2026-06-15T00:50:13.514514",
+     "start_time": "2026-06-15T02:06:26.351930",
      "status": "completed"
     },
     "tags": []
@@ -1823,19 +1823,19 @@
   {
    "cell_type": "code",
    "execution_count": 28,
-   "id": "fa953c13",
+   "id": "4adda652",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:50:13.785282Z",
-     "iopub.status.busy": "2026-06-15T00:50:13.784237Z",
-     "iopub.status.idle": "2026-06-15T00:50:13.791181Z",
-     "shell.execute_reply": "2026-06-15T00:50:13.790583Z"
+     "iopub.execute_input": "2026-06-15T02:06:26.624355Z",
+     "iopub.status.busy": "2026-06-15T02:06:26.624013Z",
+     "iopub.status.idle": "2026-06-15T02:06:26.631158Z",
+     "shell.execute_reply": "2026-06-15T02:06:26.630348Z"
     },
     "papermill": {
-     "duration": 0.097058,
-     "end_time": "2026-06-15T00:50:13.792308",
+     "duration": 0.097556,
+     "end_time": "2026-06-15T02:06:26.632368",
      "exception": false,
-     "start_time": "2026-06-15T00:50:13.695250",
+     "start_time": "2026-06-15T02:06:26.534812",
      "status": "completed"
     },
     "tags": []
@@ -1867,19 +1867,19 @@
   {
    "cell_type": "code",
    "execution_count": 29,
-   "id": "4f29d2bf",
+   "id": "2ade12c2",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:50:13.969611Z",
-     "iopub.status.busy": "2026-06-15T00:50:13.969176Z",
-     "iopub.status.idle": "2026-06-15T00:50:13.973303Z",
-     "shell.execute_reply": "2026-06-15T00:50:13.972472Z"
+     "iopub.execute_input": "2026-06-15T02:06:26.808748Z",
+     "iopub.status.busy": "2026-06-15T02:06:26.808172Z",
+     "iopub.status.idle": "2026-06-15T02:06:26.812282Z",
+     "shell.execute_reply": "2026-06-15T02:06:26.811434Z"
     },
     "papermill": {
-     "duration": 0.09436,
-     "end_time": "2026-06-15T00:50:13.974557",
+     "duration": 0.093651,
+     "end_time": "2026-06-15T02:06:26.813498",
      "exception": false,
-     "start_time": "2026-06-15T00:50:13.880197",
+     "start_time": "2026-06-15T02:06:26.719847",
      "status": "completed"
     },
     "tags": []
@@ -1897,19 +1897,19 @@
   {
    "cell_type": "code",
    "execution_count": 30,
-   "id": "6dd38fde",
+   "id": "32ea570e",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:50:14.150665Z",
-     "iopub.status.busy": "2026-06-15T00:50:14.149796Z",
-     "iopub.status.idle": "2026-06-15T00:51:09.658280Z",
-     "shell.execute_reply": "2026-06-15T00:51:09.657413Z"
+     "iopub.execute_input": "2026-06-15T02:06:26.990180Z",
+     "iopub.status.busy": "2026-06-15T02:06:26.989477Z",
+     "iopub.status.idle": "2026-06-15T02:07:38.021491Z",
+     "shell.execute_reply": "2026-06-15T02:07:38.020375Z"
     },
     "papermill": {
-     "duration": 55.597498,
-     "end_time": "2026-06-15T00:51:09.659897",
+     "duration": 71.122433,
+     "end_time": "2026-06-15T02:07:38.022744",
      "exception": false,
-     "start_time": "2026-06-15T00:50:14.062399",
+     "start_time": "2026-06-15T02:06:26.900311",
      "status": "completed"
     },
     "tags": []
@@ -1940,7 +1940,7 @@
     {
      "data": {
       "application/vnd.jupyter.widget-view+json": {
-       "model_id": "3322a56977c240bcab6a6477f75dcf09",
+       "model_id": "5048e110c6f24d0f9d7e14dbbffb0805",
        "version_major": 2,
        "version_minor": 0
       },
@@ -1954,7 +1954,7 @@
     {
      "data": {
       "application/vnd.jupyter.widget-view+json": {
-       "model_id": "8373e78ee9714064b962b65bc00ad3b2",
+       "model_id": "57b5446639934c899bd3f97c0427696a",
        "version_major": 2,
        "version_minor": 0
       },
@@ -1968,7 +1968,7 @@
     {
      "data": {
       "application/vnd.jupyter.widget-view+json": {
-       "model_id": "2c29fbbff9a747f394344843bd049345",
+       "model_id": "85a2dc7830e8431481460f9f24d0d94a",
        "version_major": 2,
        "version_minor": 0
       },
@@ -1991,8 +1991,8 @@
      "name": "stdout",
      "output_type": "stream",
      "text": [
-      "CPU times: user 22.4 s, sys: 3.55 s, total: 26 s\n",
-      "Wall time: 55.5 s\n"
+      "CPU times: user 22.3 s, sys: 3.73 s, total: 26 s\n",
+      "Wall time: 1min 11s\n"
      ]
     }
    ],
@@ -2016,19 +2016,19 @@
   {
    "cell_type": "code",
    "execution_count": 31,
-   "id": "f5cb0feb",
+   "id": "9b229299",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:51:09.851645Z",
-     "iopub.status.busy": "2026-06-15T00:51:09.851334Z",
-     "iopub.status.idle": "2026-06-15T00:51:09.994487Z",
-     "shell.execute_reply": "2026-06-15T00:51:09.993823Z"
+     "iopub.execute_input": "2026-06-15T02:07:38.203168Z",
+     "iopub.status.busy": "2026-06-15T02:07:38.202694Z",
+     "iopub.status.idle": "2026-06-15T02:07:38.418431Z",
+     "shell.execute_reply": "2026-06-15T02:07:38.417607Z"
     },
     "papermill": {
-     "duration": 0.241304,
-     "end_time": "2026-06-15T00:51:09.995631",
+     "duration": 0.306813,
+     "end_time": "2026-06-15T02:07:38.419733",
      "exception": false,
-     "start_time": "2026-06-15T00:51:09.754327",
+     "start_time": "2026-06-15T02:07:38.112920",
      "status": "completed"
     },
     "tags": []
@@ -2053,19 +2053,19 @@
   {
    "cell_type": "code",
    "execution_count": 32,
-   "id": "fe90a671",
+   "id": "8fdc53de",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:51:10.178508Z",
-     "iopub.status.busy": "2026-06-15T00:51:10.177800Z",
-     "iopub.status.idle": "2026-06-15T00:51:10.183412Z",
-     "shell.execute_reply": "2026-06-15T00:51:10.182628Z"
+     "iopub.execute_input": "2026-06-15T02:07:38.601982Z",
+     "iopub.status.busy": "2026-06-15T02:07:38.601594Z",
+     "iopub.status.idle": "2026-06-15T02:07:38.607114Z",
+     "shell.execute_reply": "2026-06-15T02:07:38.606285Z"
     },
     "papermill": {
-     "duration": 0.098076,
-     "end_time": "2026-06-15T00:51:10.184802",
+     "duration": 0.099055,
+     "end_time": "2026-06-15T02:07:38.608483",
      "exception": false,
-     "start_time": "2026-06-15T00:51:10.086726",
+     "start_time": "2026-06-15T02:07:38.509428",
      "status": "completed"
     },
     "tags": []
@@ -2092,19 +2092,19 @@
   {
    "cell_type": "code",
    "execution_count": 33,
-   "id": "b4157861",
+   "id": "4a725994",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:51:10.364855Z",
-     "iopub.status.busy": "2026-06-15T00:51:10.364136Z",
-     "iopub.status.idle": "2026-06-15T00:51:10.369194Z",
-     "shell.execute_reply": "2026-06-15T00:51:10.368317Z"
+     "iopub.execute_input": "2026-06-15T02:07:38.796591Z",
+     "iopub.status.busy": "2026-06-15T02:07:38.795985Z",
+     "iopub.status.idle": "2026-06-15T02:07:38.800552Z",
+     "shell.execute_reply": "2026-06-15T02:07:38.800067Z"
     },
     "papermill": {
-     "duration": 0.095812,
-     "end_time": "2026-06-15T00:51:10.370295",
+     "duration": 0.099757,
+     "end_time": "2026-06-15T02:07:38.801670",
      "exception": false,
-     "start_time": "2026-06-15T00:51:10.274483",
+     "start_time": "2026-06-15T02:07:38.701913",
      "status": "completed"
     },
     "tags": []
@@ -2123,19 +2123,19 @@
   {
    "cell_type": "code",
    "execution_count": 34,
-   "id": "77059b99",
+   "id": "0c90830c",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:51:10.549299Z",
-     "iopub.status.busy": "2026-06-15T00:51:10.548926Z",
-     "iopub.status.idle": "2026-06-15T00:51:10.566413Z",
-     "shell.execute_reply": "2026-06-15T00:51:10.565664Z"
+     "iopub.execute_input": "2026-06-15T02:07:38.983229Z",
+     "iopub.status.busy": "2026-06-15T02:07:38.982525Z",
+     "iopub.status.idle": "2026-06-15T02:07:38.999976Z",
+     "shell.execute_reply": "2026-06-15T02:07:38.999255Z"
     },
     "papermill": {
-     "duration": 0.109174,
-     "end_time": "2026-06-15T00:51:10.567833",
+     "duration": 0.106618,
+     "end_time": "2026-06-15T02:07:39.001268",
      "exception": false,
-     "start_time": "2026-06-15T00:51:10.458659",
+     "start_time": "2026-06-15T02:07:38.894650",
      "status": "completed"
     },
     "tags": []
@@ -2234,19 +2234,19 @@
   {
    "cell_type": "code",
    "execution_count": 35,
-   "id": "71aea034",
+   "id": "62a3aabf",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:51:10.745698Z",
-     "iopub.status.busy": "2026-06-15T00:51:10.745346Z",
-     "iopub.status.idle": "2026-06-15T00:51:11.010672Z",
-     "shell.execute_reply": "2026-06-15T00:51:11.009812Z"
+     "iopub.execute_input": "2026-06-15T02:07:39.180153Z",
+     "iopub.status.busy": "2026-06-15T02:07:39.179192Z",
+     "iopub.status.idle": "2026-06-15T02:07:39.440156Z",
+     "shell.execute_reply": "2026-06-15T02:07:39.439421Z"
     },
     "papermill": {
-     "duration": 0.355277,
-     "end_time": "2026-06-15T00:51:11.012055",
+     "duration": 0.350918,
+     "end_time": "2026-06-15T02:07:39.441313",
      "exception": false,
-     "start_time": "2026-06-15T00:51:10.656778",
+     "start_time": "2026-06-15T02:07:39.090395",
      "status": "completed"
     },
     "tags": []
@@ -2280,13 +2280,13 @@
   },
   {
    "cell_type": "markdown",
-   "id": "81982c00",
+   "id": "e8c105dd",
    "metadata": {
     "papermill": {
-     "duration": 0.089716,
-     "end_time": "2026-06-15T00:51:11.191850",
+     "duration": 0.088183,
+     "end_time": "2026-06-15T02:07:39.618948",
      "exception": false,
-     "start_time": "2026-06-15T00:51:11.102134",
+     "start_time": "2026-06-15T02:07:39.530765",
      "status": "completed"
     },
     "tags": []
@@ -2298,19 +2298,19 @@
   {
    "cell_type": "code",
    "execution_count": 36,
-   "id": "3d48c3eb",
+   "id": "bfcf017e",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:51:11.374045Z",
-     "iopub.status.busy": "2026-06-15T00:51:11.373283Z",
-     "iopub.status.idle": "2026-06-15T00:51:11.377609Z",
-     "shell.execute_reply": "2026-06-15T00:51:11.376721Z"
+     "iopub.execute_input": "2026-06-15T02:07:39.797093Z",
+     "iopub.status.busy": "2026-06-15T02:07:39.796374Z",
+     "iopub.status.idle": "2026-06-15T02:07:39.800569Z",
+     "shell.execute_reply": "2026-06-15T02:07:39.799709Z"
     },
     "papermill": {
-     "duration": 0.097503,
-     "end_time": "2026-06-15T00:51:11.378951",
+     "duration": 0.094717,
+     "end_time": "2026-06-15T02:07:39.801759",
      "exception": false,
-     "start_time": "2026-06-15T00:51:11.281448",
+     "start_time": "2026-06-15T02:07:39.707042",
      "status": "completed"
     },
     "tags": []
@@ -2324,19 +2324,19 @@
   {
    "cell_type": "code",
    "execution_count": 37,
-   "id": "4fb978eb",
+   "id": "ee3ae07e",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:51:11.562108Z",
-     "iopub.status.busy": "2026-06-15T00:51:11.561298Z",
-     "iopub.status.idle": "2026-06-15T00:51:11.599386Z",
-     "shell.execute_reply": "2026-06-15T00:51:11.598773Z"
+     "iopub.execute_input": "2026-06-15T02:07:39.979148Z",
+     "iopub.status.busy": "2026-06-15T02:07:39.978708Z",
+     "iopub.status.idle": "2026-06-15T02:07:40.016753Z",
+     "shell.execute_reply": "2026-06-15T02:07:40.016168Z"
     },
     "papermill": {
-     "duration": 0.132142,
-     "end_time": "2026-06-15T00:51:11.600777",
+     "duration": 0.128582,
+     "end_time": "2026-06-15T02:07:40.017896",
      "exception": false,
-     "start_time": "2026-06-15T00:51:11.468635",
+     "start_time": "2026-06-15T02:07:39.889314",
      "status": "completed"
     },
     "tags": []
@@ -2349,19 +2349,19 @@
   {
    "cell_type": "code",
    "execution_count": 38,
-   "id": "010995b3",
+   "id": "eba229a3",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:51:11.781058Z",
-     "iopub.status.busy": "2026-06-15T00:51:11.780205Z",
-     "iopub.status.idle": "2026-06-15T00:51:12.264802Z",
-     "shell.execute_reply": "2026-06-15T00:51:12.264167Z"
+     "iopub.execute_input": "2026-06-15T02:07:40.196777Z",
+     "iopub.status.busy": "2026-06-15T02:07:40.196392Z",
+     "iopub.status.idle": "2026-06-15T02:07:40.670872Z",
+     "shell.execute_reply": "2026-06-15T02:07:40.670244Z"
     },
     "papermill": {
-     "duration": 0.57611,
-     "end_time": "2026-06-15T00:51:12.266025",
+     "duration": 0.565039,
+     "end_time": "2026-06-15T02:07:40.672138",
      "exception": false,
-     "start_time": "2026-06-15T00:51:11.689915",
+     "start_time": "2026-06-15T02:07:40.107099",
      "status": "completed"
     },
     "tags": []
@@ -2399,19 +2399,19 @@
   {
    "cell_type": "code",
    "execution_count": 39,
-   "id": "2cc00972",
+   "id": "a30af925",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:51:12.448898Z",
-     "iopub.status.busy": "2026-06-15T00:51:12.448065Z",
-     "iopub.status.idle": "2026-06-15T00:51:12.452303Z",
-     "shell.execute_reply": "2026-06-15T00:51:12.451481Z"
+     "iopub.execute_input": "2026-06-15T02:07:40.850544Z",
+     "iopub.status.busy": "2026-06-15T02:07:40.850169Z",
+     "iopub.status.idle": "2026-06-15T02:07:40.854346Z",
+     "shell.execute_reply": "2026-06-15T02:07:40.853437Z"
     },
     "papermill": {
-     "duration": 0.096887,
-     "end_time": "2026-06-15T00:51:12.453484",
+     "duration": 0.094365,
+     "end_time": "2026-06-15T02:07:40.855537",
      "exception": false,
-     "start_time": "2026-06-15T00:51:12.356597",
+     "start_time": "2026-06-15T02:07:40.761172",
      "status": "completed"
     },
     "tags": []
@@ -2425,19 +2425,19 @@
   {
    "cell_type": "code",
    "execution_count": 40,
-   "id": "e81fc086",
+   "id": "8b794c77",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:51:12.642298Z",
-     "iopub.status.busy": "2026-06-15T00:51:12.641610Z",
-     "iopub.status.idle": "2026-06-15T00:51:12.648774Z",
-     "shell.execute_reply": "2026-06-15T00:51:12.647803Z"
+     "iopub.execute_input": "2026-06-15T02:07:41.033121Z",
+     "iopub.status.busy": "2026-06-15T02:07:41.032384Z",
+     "iopub.status.idle": "2026-06-15T02:07:41.038323Z",
+     "shell.execute_reply": "2026-06-15T02:07:41.037715Z"
     },
     "papermill": {
-     "duration": 0.101864,
-     "end_time": "2026-06-15T00:51:12.650115",
+     "duration": 0.096133,
+     "end_time": "2026-06-15T02:07:41.039405",
      "exception": false,
-     "start_time": "2026-06-15T00:51:12.548251",
+     "start_time": "2026-06-15T02:07:40.943272",
      "status": "completed"
     },
     "tags": []
@@ -2452,19 +2452,19 @@
   {
    "cell_type": "code",
    "execution_count": 41,
-   "id": "930de46c",
+   "id": "b7ae3a4f",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:51:12.855207Z",
-     "iopub.status.busy": "2026-06-15T00:51:12.854712Z",
-     "iopub.status.idle": "2026-06-15T00:51:12.866024Z",
-     "shell.execute_reply": "2026-06-15T00:51:12.865215Z"
+     "iopub.execute_input": "2026-06-15T02:07:41.299689Z",
+     "iopub.status.busy": "2026-06-15T02:07:41.299001Z",
+     "iopub.status.idle": "2026-06-15T02:07:41.309464Z",
+     "shell.execute_reply": "2026-06-15T02:07:41.308621Z"
     },
     "papermill": {
-     "duration": 0.1146,
-     "end_time": "2026-06-15T00:51:12.867218",
+     "duration": 0.103167,
+     "end_time": "2026-06-15T02:07:41.310585",
      "exception": false,
-     "start_time": "2026-06-15T00:51:12.752618",
+     "start_time": "2026-06-15T02:07:41.207418",
      "status": "completed"
     },
     "tags": []
@@ -2477,7 +2477,7 @@
       "Allocated: 0.055 GB\n",
       "Reserved: 0.234 GB\n",
       "Allocated: 0.055 GB\n",
-      "Reserved: 0.109 GB\n"
+      "Reserved: 0.111 GB\n"
      ]
     }
    ],
@@ -2492,19 +2492,19 @@
   {
    "cell_type": "code",
    "execution_count": 42,
-   "id": "d217a7b0",
+   "id": "e00b2336",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:51:13.052268Z",
-     "iopub.status.busy": "2026-06-15T00:51:13.051590Z",
-     "iopub.status.idle": "2026-06-15T00:51:13.060107Z",
-     "shell.execute_reply": "2026-06-15T00:51:13.059121Z"
+     "iopub.execute_input": "2026-06-15T02:07:41.489760Z",
+     "iopub.status.busy": "2026-06-15T02:07:41.489107Z",
+     "iopub.status.idle": "2026-06-15T02:07:41.497381Z",
+     "shell.execute_reply": "2026-06-15T02:07:41.496495Z"
     },
     "papermill": {
-     "duration": 0.102611,
-     "end_time": "2026-06-15T00:51:13.061343",
+     "duration": 0.099404,
+     "end_time": "2026-06-15T02:07:41.498636",
      "exception": false,
-     "start_time": "2026-06-15T00:51:12.958732",
+     "start_time": "2026-06-15T02:07:41.399232",
      "status": "completed"
     },
     "tags": []
@@ -2569,19 +2569,19 @@
   {
    "cell_type": "code",
    "execution_count": 43,
-   "id": "629a489d",
+   "id": "df4f8f8b",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:51:13.263623Z",
-     "iopub.status.busy": "2026-06-15T00:51:13.263022Z",
-     "iopub.status.idle": "2026-06-15T00:51:16.581413Z",
-     "shell.execute_reply": "2026-06-15T00:51:16.580602Z"
+     "iopub.execute_input": "2026-06-15T02:07:41.681966Z",
+     "iopub.status.busy": "2026-06-15T02:07:41.681178Z",
+     "iopub.status.idle": "2026-06-15T02:07:45.369102Z",
+     "shell.execute_reply": "2026-06-15T02:07:45.367964Z"
     },
     "papermill": {
-     "duration": 3.410298,
-     "end_time": "2026-06-15T00:51:16.582611",
+     "duration": 3.781496,
+     "end_time": "2026-06-15T02:07:45.370514",
      "exception": false,
-     "start_time": "2026-06-15T00:51:13.172313",
+     "start_time": "2026-06-15T02:07:41.589018",
      "status": "completed"
     },
     "tags": []
@@ -2598,7 +2598,7 @@
      "name": "stderr",
      "output_type": "stream",
      "text": [
-      "100%|██████████| 3/3 [00:02<00:00,  1.43it/s]\n"
+      "100%|██████████| 3/3 [00:02<00:00,  1.28it/s]\n"
      ]
     },
     {
@@ -2664,19 +2664,19 @@
   {
    "cell_type": "code",
    "execution_count": 44,
-   "id": "334f59a6",
+   "id": "05dca0ca",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:51:16.769372Z",
-     "iopub.status.busy": "2026-06-15T00:51:16.768486Z",
-     "iopub.status.idle": "2026-06-15T00:51:16.773353Z",
-     "shell.execute_reply": "2026-06-15T00:51:16.772757Z"
+     "iopub.execute_input": "2026-06-15T02:07:45.557745Z",
+     "iopub.status.busy": "2026-06-15T02:07:45.556850Z",
+     "iopub.status.idle": "2026-06-15T02:07:45.561616Z",
+     "shell.execute_reply": "2026-06-15T02:07:45.561064Z"
     },
     "papermill": {
-     "duration": 0.09804,
-     "end_time": "2026-06-15T00:51:16.774489",
+     "duration": 0.097972,
+     "end_time": "2026-06-15T02:07:45.562674",
      "exception": false,
-     "start_time": "2026-06-15T00:51:16.676449",
+     "start_time": "2026-06-15T02:07:45.464702",
      "status": "completed"
     },
     "tags": []
@@ -2699,19 +2699,19 @@
   {
    "cell_type": "code",
    "execution_count": 45,
-   "id": "238b71f5",
+   "id": "221fff33",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:51:17.044346Z",
-     "iopub.status.busy": "2026-06-15T00:51:17.043521Z",
-     "iopub.status.idle": "2026-06-15T00:51:17.047347Z",
-     "shell.execute_reply": "2026-06-15T00:51:17.046725Z"
+     "iopub.execute_input": "2026-06-15T02:07:45.748006Z",
+     "iopub.status.busy": "2026-06-15T02:07:45.747333Z",
+     "iopub.status.idle": "2026-06-15T02:07:45.750905Z",
+     "shell.execute_reply": "2026-06-15T02:07:45.750323Z"
     },
     "papermill": {
-     "duration": 0.183732,
-     "end_time": "2026-06-15T00:51:17.048407",
+     "duration": 0.098011,
+     "end_time": "2026-06-15T02:07:45.751975",
      "exception": false,
-     "start_time": "2026-06-15T00:51:16.864675",
+     "start_time": "2026-06-15T02:07:45.653964",
      "status": "completed"
     },
     "tags": []
@@ -2724,19 +2724,19 @@
   {
    "cell_type": "code",
    "execution_count": 46,
-   "id": "278a8940",
+   "id": "295afe17",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:51:17.233091Z",
-     "iopub.status.busy": "2026-06-15T00:51:17.232644Z",
-     "iopub.status.idle": "2026-06-15T00:52:19.893268Z",
-     "shell.execute_reply": "2026-06-15T00:52:19.892243Z"
+     "iopub.execute_input": "2026-06-15T02:07:45.931980Z",
+     "iopub.status.busy": "2026-06-15T02:07:45.931532Z",
+     "iopub.status.idle": "2026-06-15T02:08:49.078725Z",
+     "shell.execute_reply": "2026-06-15T02:08:49.077949Z"
     },
     "papermill": {
-     "duration": 62.846764,
-     "end_time": "2026-06-15T00:52:19.987208",
+     "duration": 63.334627,
+     "end_time": "2026-06-15T02:08:49.175581",
      "exception": false,
-     "start_time": "2026-06-15T00:51:17.140444",
+     "start_time": "2026-06-15T02:07:45.840954",
      "status": "completed"
     },
     "tags": []
@@ -2746,26 +2746,26 @@
      "name": "stderr",
      "output_type": "stream",
      "text": [
+      "100%|██████████| 3/3 [00:02<00:00,  1.28it/s]\n",
       "100%|██████████| 3/3 [00:02<00:00,  1.31it/s]\n",
-      "100%|██████████| 3/3 [00:02<00:00,  1.29it/s]\n",
+      "100%|██████████| 3/3 [00:02<00:00,  1.32it/s]\n",
       "100%|██████████| 3/3 [00:02<00:00,  1.27it/s]\n",
-      "100%|██████████| 3/3 [00:02<00:00,  1.40it/s]\n",
-      "100%|██████████| 2/2 [00:01<00:00,  1.15it/s]\n",
-      "100%|██████████| 2/2 [00:01<00:00,  1.12it/s]\n",
-      "100%|██████████| 2/2 [00:01<00:00,  1.14it/s]\n",
-      "100%|██████████| 2/2 [00:01<00:00,  1.07it/s]\n",
-      "100%|██████████| 3/3 [00:03<00:00,  1.06s/it]\n",
-      "100%|██████████| 3/3 [00:03<00:00,  1.07s/it]\n",
-      "100%|██████████| 3/3 [00:03<00:00,  1.11s/it]\n",
-      "100%|██████████| 3/3 [00:03<00:00,  1.17s/it]\n"
+      "100%|██████████| 2/2 [00:01<00:00,  1.16it/s]\n",
+      "100%|██████████| 2/2 [00:01<00:00,  1.13it/s]\n",
+      "100%|██████████| 2/2 [00:01<00:00,  1.11it/s]\n",
+      "100%|██████████| 2/2 [00:01<00:00,  1.11it/s]\n",
+      "100%|██████████| 3/3 [00:03<00:00,  1.14s/it]\n",
+      "100%|██████████| 3/3 [00:03<00:00,  1.22s/it]\n",
+      "100%|██████████| 3/3 [00:03<00:00,  1.17s/it]\n",
+      "100%|██████████| 3/3 [00:03<00:00,  1.10s/it]\n"
      ]
     },
     {
      "name": "stdout",
      "output_type": "stream",
      "text": [
-      "CPU times: user 27.4 s, sys: 16.6 s, total: 44 s\n",
-      "Wall time: 1min 2s\n"
+      "CPU times: user 27.5 s, sys: 16.7 s, total: 44.1 s\n",
+      "Wall time: 1min 3s\n"
      ]
     }
    ],
@@ -2840,19 +2840,19 @@
   {
    "cell_type": "code",
    "execution_count": 47,
-   "id": "b4f30944",
+   "id": "40256164",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:52:20.174503Z",
-     "iopub.status.busy": "2026-06-15T00:52:20.173947Z",
-     "iopub.status.idle": "2026-06-15T00:52:20.907103Z",
-     "shell.execute_reply": "2026-06-15T00:52:20.906333Z"
+     "iopub.execute_input": "2026-06-15T02:08:49.367900Z",
+     "iopub.status.busy": "2026-06-15T02:08:49.367298Z",
+     "iopub.status.idle": "2026-06-15T02:08:50.115370Z",
+     "shell.execute_reply": "2026-06-15T02:08:50.114511Z"
     },
     "papermill": {
-     "duration": 0.82913,
-     "end_time": "2026-06-15T00:52:20.908292",
+     "duration": 0.847894,
+     "end_time": "2026-06-15T02:08:50.116813",
      "exception": false,
-     "start_time": "2026-06-15T00:52:20.079162",
+     "start_time": "2026-06-15T02:08:49.268919",
      "status": "completed"
     },
     "tags": []
@@ -2969,19 +2969,19 @@
   {
    "cell_type": "code",
    "execution_count": 48,
-   "id": "fad4ed19",
+   "id": "2b5025bb",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:52:21.113295Z",
-     "iopub.status.busy": "2026-06-15T00:52:21.112383Z",
-     "iopub.status.idle": "2026-06-15T00:52:21.548276Z",
-     "shell.execute_reply": "2026-06-15T00:52:21.547563Z"
+     "iopub.execute_input": "2026-06-15T02:08:50.336778Z",
+     "iopub.status.busy": "2026-06-15T02:08:50.335893Z",
+     "iopub.status.idle": "2026-06-15T02:08:50.801877Z",
+     "shell.execute_reply": "2026-06-15T02:08:50.801159Z"
     },
     "papermill": {
-     "duration": 0.53834,
-     "end_time": "2026-06-15T00:52:21.549950",
+     "duration": 0.573582,
+     "end_time": "2026-06-15T02:08:50.803657",
      "exception": false,
-     "start_time": "2026-06-15T00:52:21.011610",
+     "start_time": "2026-06-15T02:08:50.230075",
      "status": "completed"
     },
     "tags": []
@@ -3039,19 +3039,19 @@
   {
    "cell_type": "code",
    "execution_count": 49,
-   "id": "55fdab24",
+   "id": "09f562f7",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:52:21.750287Z",
-     "iopub.status.busy": "2026-06-15T00:52:21.749324Z",
-     "iopub.status.idle": "2026-06-15T00:56:33.936088Z",
-     "shell.execute_reply": "2026-06-15T00:56:33.935310Z"
+     "iopub.execute_input": "2026-06-15T02:08:51.006494Z",
+     "iopub.status.busy": "2026-06-15T02:08:51.006157Z",
+     "iopub.status.idle": "2026-06-15T02:13:03.451432Z",
+     "shell.execute_reply": "2026-06-15T02:13:03.450632Z"
     },
     "papermill": {
-     "duration": 252.388458,
-     "end_time": "2026-06-15T00:56:34.038293",
+     "duration": 252.646222,
+     "end_time": "2026-06-15T02:13:03.553690",
      "exception": false,
-     "start_time": "2026-06-15T00:52:21.649835",
+     "start_time": "2026-06-15T02:08:50.907468",
      "status": "completed"
     },
     "tags": []
@@ -3061,7 +3061,7 @@
      "name": "stderr",
      "output_type": "stream",
      "text": [
-      "100%|██████████| 3/3 [04:12<00:00, 84.06s/it]"
+      "100%|██████████| 3/3 [04:12<00:00, 84.15s/it]"
      ]
     },
     {
@@ -3070,7 +3070,7 @@
      "text": [
       "{1004283650: 0.41329781010269795, 11460685: 0.39234601749232256, 3866421231: 0.3040600242846357}\n",
       "0.3699012839598854\n",
-      "CPU times: user 3min 21s, sys: 1min 43s, total: 5min 5s\n",
+      "CPU times: user 3min 22s, sys: 1min 43s, total: 5min 5s\n",
       "Wall time: 4min 12s\n"
      ]
     },
@@ -3099,13 +3099,13 @@
   },
   {
    "cell_type": "markdown",
-   "id": "68cea713",
+   "id": "d92de467",
    "metadata": {
     "papermill": {
-     "duration": 0.098047,
-     "end_time": "2026-06-15T00:56:34.235152",
+     "duration": 0.097784,
+     "end_time": "2026-06-15T02:13:03.752853",
      "exception": false,
-     "start_time": "2026-06-15T00:56:34.137105",
+     "start_time": "2026-06-15T02:13:03.655069",
      "status": "completed"
     },
     "tags": []
@@ -3120,19 +3120,19 @@
   {
    "cell_type": "code",
    "execution_count": 50,
-   "id": "73f2639b",
+   "id": "121401c7",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:56:34.435547Z",
-     "iopub.status.busy": "2026-06-15T00:56:34.434708Z",
-     "iopub.status.idle": "2026-06-15T00:56:35.666035Z",
-     "shell.execute_reply": "2026-06-15T00:56:35.665337Z"
+     "iopub.execute_input": "2026-06-15T02:13:03.952160Z",
+     "iopub.status.busy": "2026-06-15T02:13:03.951689Z",
+     "iopub.status.idle": "2026-06-15T02:13:05.191995Z",
+     "shell.execute_reply": "2026-06-15T02:13:05.191364Z"
     },
     "papermill": {
-     "duration": 1.331759,
-     "end_time": "2026-06-15T00:56:35.667237",
+     "duration": 1.341824,
+     "end_time": "2026-06-15T02:13:05.193331",
      "exception": false,
-     "start_time": "2026-06-15T00:56:34.335478",
+     "start_time": "2026-06-15T02:13:03.851507",
      "status": "completed"
     },
     "tags": []
@@ -3162,13 +3162,13 @@
   },
   {
    "cell_type": "markdown",
-   "id": "c126328c",
+   "id": "6a103948",
    "metadata": {
     "papermill": {
-     "duration": 0.09824,
-     "end_time": "2026-06-15T00:56:35.864566",
+     "duration": 0.098041,
+     "end_time": "2026-06-15T02:13:05.393622",
      "exception": false,
-     "start_time": "2026-06-15T00:56:35.766326",
+     "start_time": "2026-06-15T02:13:05.295581",
      "status": "completed"
     },
     "tags": []
@@ -3179,13 +3179,13 @@
   },
   {
    "cell_type": "markdown",
-   "id": "2ab35b80",
+   "id": "14a3e31f",
    "metadata": {
     "papermill": {
-     "duration": 0.099524,
-     "end_time": "2026-06-15T00:56:36.064153",
+     "duration": 0.097196,
+     "end_time": "2026-06-15T02:13:05.588640",
      "exception": false,
-     "start_time": "2026-06-15T00:56:35.964629",
+     "start_time": "2026-06-15T02:13:05.491444",
      "status": "completed"
     },
     "tags": []
@@ -3197,19 +3197,19 @@
   {
    "cell_type": "code",
    "execution_count": 51,
-   "id": "08470085",
+   "id": "96a1cb90",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:56:36.263166Z",
-     "iopub.status.busy": "2026-06-15T00:56:36.262391Z",
-     "iopub.status.idle": "2026-06-15T00:56:36.571782Z",
-     "shell.execute_reply": "2026-06-15T00:56:36.570628Z"
+     "iopub.execute_input": "2026-06-15T02:13:05.793857Z",
+     "iopub.status.busy": "2026-06-15T02:13:05.793338Z",
+     "iopub.status.idle": "2026-06-15T02:13:06.082378Z",
+     "shell.execute_reply": "2026-06-15T02:13:06.081089Z"
     },
     "papermill": {
-     "duration": 0.412039,
-     "end_time": "2026-06-15T00:56:36.573164",
+     "duration": 0.393051,
+     "end_time": "2026-06-15T02:13:06.083987",
      "exception": false,
-     "start_time": "2026-06-15T00:56:36.161125",
+     "start_time": "2026-06-15T02:13:05.690936",
      "status": "completed"
     },
     "tags": []
@@ -3223,19 +3223,19 @@
   {
    "cell_type": "code",
    "execution_count": 52,
-   "id": "568799a8",
+   "id": "4c836e06",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:56:36.775772Z",
-     "iopub.status.busy": "2026-06-15T00:56:36.775038Z",
-     "iopub.status.idle": "2026-06-15T00:56:37.521335Z",
-     "shell.execute_reply": "2026-06-15T00:56:37.520493Z"
+     "iopub.execute_input": "2026-06-15T02:13:06.283982Z",
+     "iopub.status.busy": "2026-06-15T02:13:06.283081Z",
+     "iopub.status.idle": "2026-06-15T02:13:07.028962Z",
+     "shell.execute_reply": "2026-06-15T02:13:07.027699Z"
     },
     "papermill": {
-     "duration": 0.848475,
-     "end_time": "2026-06-15T00:56:37.522592",
+     "duration": 0.846855,
+     "end_time": "2026-06-15T02:13:07.030480",
      "exception": false,
-     "start_time": "2026-06-15T00:56:36.674117",
+     "start_time": "2026-06-15T02:13:06.183625",
      "status": "completed"
     },
     "tags": []
@@ -3245,7 +3245,7 @@
      "name": "stdout",
      "output_type": "stream",
      "text": [
-      "CPU times: user 10.9 ms, sys: 69 ms, total: 79.9 ms\n",
+      "CPU times: user 8.22 ms, sys: 64.8 ms, total: 73 ms\n",
       "Wall time: 739 ms\n"
      ]
     }
@@ -3261,19 +3261,19 @@
   {
    "cell_type": "code",
    "execution_count": 53,
-   "id": "8d175955",
+   "id": "c9a95d08",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:56:37.730179Z",
-     "iopub.status.busy": "2026-06-15T00:56:37.729902Z",
-     "iopub.status.idle": "2026-06-15T00:56:39.669756Z",
-     "shell.execute_reply": "2026-06-15T00:56:39.669050Z"
+     "iopub.execute_input": "2026-06-15T02:13:07.233745Z",
+     "iopub.status.busy": "2026-06-15T02:13:07.233471Z",
+     "iopub.status.idle": "2026-06-15T02:13:09.143737Z",
+     "shell.execute_reply": "2026-06-15T02:13:09.143083Z"
     },
     "papermill": {
-     "duration": 2.042167,
-     "end_time": "2026-06-15T00:56:39.671205",
+     "duration": 2.015543,
+     "end_time": "2026-06-15T02:13:09.145238",
      "exception": false,
-     "start_time": "2026-06-15T00:56:37.629038",
+     "start_time": "2026-06-15T02:13:07.129695",
      "status": "completed"
     },
     "tags": []
@@ -3326,19 +3326,19 @@
   {
    "cell_type": "code",
    "execution_count": 54,
-   "id": "51be3226",
+   "id": "ad28c3ea",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-06-15T00:56:39.870610Z",
-     "iopub.status.busy": "2026-06-15T00:56:39.870291Z",
-     "iopub.status.idle": "2026-06-15T00:56:39.875643Z",
-     "shell.execute_reply": "2026-06-15T00:56:39.874892Z"
+     "iopub.execute_input": "2026-06-15T02:13:09.345322Z",
+     "iopub.status.busy": "2026-06-15T02:13:09.345041Z",
+     "iopub.status.idle": "2026-06-15T02:13:09.350277Z",
+     "shell.execute_reply": "2026-06-15T02:13:09.349600Z"
     },
     "papermill": {
-     "duration": 0.105597,
-     "end_time": "2026-06-15T00:56:39.876838",
+     "duration": 0.106721,
+     "end_time": "2026-06-15T02:13:09.351413",
      "exception": false,
-     "start_time": "2026-06-15T00:56:39.771241",
+     "start_time": "2026-06-15T02:13:09.244692",
      "status": "completed"
     },
     "tags": []
@@ -3347,7 +3347,7 @@
     {
      "data": {
       "text/plain": [
-       "'2026-06-15-00-56-39'"
+       "'2026-06-15-02-13-09'"
       ]
      },
      "execution_count": 54,
@@ -3434,20 +3434,79 @@
   },
   "papermill": {
    "default_parameters": {},
-   "duration": 553.495998,
-   "end_time": "2026-06-15T00:56:43.305898",
+   "duration": 574.386926,
+   "end_time": "2026-06-15T02:13:12.750527",
    "environment_variables": {},
    "exception": null,
    "input_path": "__notebook__.ipynb",
    "output_path": "__notebook__.ipynb",
    "parameters": {},
-   "start_time": "2026-06-15T00:47:29.809900",
+   "start_time": "2026-06-15T02:03:38.363601",
    "version": "2.6.0"
   },
   "widgets": {
    "application/vnd.jupyter.widget-state+json": {
     "state": {
-     "010d42663fea49829fa788f1ffebfd1b": {
+     "0512d2abe86e47d199c83f6bddf4b051": {
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "model_name": "HTMLStyleModel",
+      "state": {
+       "_model_module": "@jupyter-widgets/controls",
+       "_model_module_version": "2.0.0",
+       "_model_name": "HTMLStyleModel",
+       "_view_count": null,
+       "_view_module": "@jupyter-widgets/base",
+       "_view_module_version": "2.0.0",
+       "_view_name": "StyleView",
+       "background": null,
+       "description_width": "",
+       "font_size": null,
+       "text_color": null
+      }
+     },
+     "066c701ddc0b409293b651a8851647ae": {
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "model_name": "HTMLModel",
+      "state": {
+       "_dom_classes": [],
+       "_model_module": "@jupyter-widgets/controls",
+       "_model_module_version": "2.0.0",
+       "_model_name": "HTMLModel",
+       "_view_count": null,
+       "_view_module": "@jupyter-widgets/controls",
+       "_view_module_version": "2.0.0",
+       "_view_name": "HTMLView",
+       "description": "",
+       "description_allow_html": false,
+       "layout": "IPY_MODEL_5b0856ebc1a0408ba23af2ec493a5b47",
+       "placeholder": "​",
+       "style": "IPY_MODEL_0512d2abe86e47d199c83f6bddf4b051",
+       "tabbable": null,
+       "tooltip": null,
+       "value": " 9/9 [00:02&lt;00:00,  3.68it/s]"
+      }
+     },
+     "0c42ac2fbb9e46dd9c48454ae1226067": {
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "model_name": "HTMLStyleModel",
+      "state": {
+       "_model_module": "@jupyter-widgets/controls",
+       "_model_module_version": "2.0.0",
+       "_model_name": "HTMLStyleModel",
+       "_view_count": null,
+       "_view_module": "@jupyter-widgets/base",
+       "_view_module_version": "2.0.0",
+       "_view_name": "StyleView",
+       "background": null,
+       "description_width": "",
+       "font_size": null,
+       "text_color": null
+      }
+     },
+     "20f1df79aa704852bcf5e7ec1048c429": {
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
       "model_name": "LayoutModel",
@@ -3500,7 +3559,7 @@
        "width": null
       }
      },
-     "172627a4ebda498d9bddb4d97e613868": {
+     "2278a01cfbad4ad4b27d4004aa554956": {
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
       "model_name": "HTMLModel",
@@ -3515,746 +3574,15 @@
        "_view_name": "HTMLView",
        "description": "",
        "description_allow_html": false,
-       "layout": "IPY_MODEL_e73092d7b8c34eb68263f6a0628c6219",
+       "layout": "IPY_MODEL_a25e66298cc242bd98db16763703f14f",
        "placeholder": "​",
-       "style": "IPY_MODEL_a14fcd9217fb4bb982f0d0f3587a3145",
+       "style": "IPY_MODEL_d8f77f6cceab42e08728b38204066333",
        "tabbable": null,
        "tooltip": null,
-       "value": "Epoch 0: 100%"
+       "value": "Validation DataLoader 0: 100%"
       }
      },
-     "27db548bef994a82ab3257751a463adb": {
-      "model_module": "@jupyter-widgets/controls",
-      "model_module_version": "2.0.0",
-      "model_name": "HTMLModel",
-      "state": {
-       "_dom_classes": [],
-       "_model_module": "@jupyter-widgets/controls",
-       "_model_module_version": "2.0.0",
-       "_model_name": "HTMLModel",
-       "_view_count": null,
-       "_view_module": "@jupyter-widgets/controls",
-       "_view_module_version": "2.0.0",
-       "_view_name": "HTMLView",
-       "description": "",
-       "description_allow_html": false,
-       "layout": "IPY_MODEL_6d0070fc1e1840fc8d3d630b01a45ba6",
-       "placeholder": "​",
-       "style": "IPY_MODEL_e07169f1cbe144afb773e0f51629dc9b",
-       "tabbable": null,
-       "tooltip": null,
-       "value": " 9/9 [00:02&lt;00:00,  3.87it/s]"
-      }
-     },
-     "2ab719b503cf4a86b057f483fcbf08a3": {
-      "model_module": "@jupyter-widgets/base",
-      "model_module_version": "2.0.0",
-      "model_name": "LayoutModel",
-      "state": {
-       "_model_module": "@jupyter-widgets/base",
-       "_model_module_version": "2.0.0",
-       "_model_name": "LayoutModel",
-       "_view_count": null,
-       "_view_module": "@jupyter-widgets/base",
-       "_view_module_version": "2.0.0",
-       "_view_name": "LayoutView",
-       "align_content": null,
-       "align_items": null,
-       "align_self": null,
-       "border_bottom": null,
-       "border_left": null,
-       "border_right": null,
-       "border_top": null,
-       "bottom": null,
-       "display": null,
-       "flex": null,
-       "flex_flow": null,
-       "grid_area": null,
-       "grid_auto_columns": null,
-       "grid_auto_flow": null,
-       "grid_auto_rows": null,
-       "grid_column": null,
-       "grid_gap": null,
-       "grid_row": null,
-       "grid_template_areas": null,
-       "grid_template_columns": null,
-       "grid_template_rows": null,
-       "height": null,
-       "justify_content": null,
-       "justify_items": null,
-       "left": null,
-       "margin": null,
-       "max_height": null,
-       "max_width": null,
-       "min_height": null,
-       "min_width": null,
-       "object_fit": null,
-       "object_position": null,
-       "order": null,
-       "overflow": null,
-       "padding": null,
-       "right": null,
-       "top": null,
-       "visibility": null,
-       "width": null
-      }
-     },
-     "2b6ad57bade04dadb1850920cf085ddc": {
-      "model_module": "@jupyter-widgets/base",
-      "model_module_version": "2.0.0",
-      "model_name": "LayoutModel",
-      "state": {
-       "_model_module": "@jupyter-widgets/base",
-       "_model_module_version": "2.0.0",
-       "_model_name": "LayoutModel",
-       "_view_count": null,
-       "_view_module": "@jupyter-widgets/base",
-       "_view_module_version": "2.0.0",
-       "_view_name": "LayoutView",
-       "align_content": null,
-       "align_items": null,
-       "align_self": null,
-       "border_bottom": null,
-       "border_left": null,
-       "border_right": null,
-       "border_top": null,
-       "bottom": null,
-       "display": null,
-       "flex": null,
-       "flex_flow": null,
-       "grid_area": null,
-       "grid_auto_columns": null,
-       "grid_auto_flow": null,
-       "grid_auto_rows": null,
-       "grid_column": null,
-       "grid_gap": null,
-       "grid_row": null,
-       "grid_template_areas": null,
-       "grid_template_columns": null,
-       "grid_template_rows": null,
-       "height": null,
-       "justify_content": null,
-       "justify_items": null,
-       "left": null,
-       "margin": null,
-       "max_height": null,
-       "max_width": null,
-       "min_height": null,
-       "min_width": null,
-       "object_fit": null,
-       "object_position": null,
-       "order": null,
-       "overflow": null,
-       "padding": null,
-       "right": null,
-       "top": null,
-       "visibility": null,
-       "width": null
-      }
-     },
-     "2c29fbbff9a747f394344843bd049345": {
-      "model_module": "@jupyter-widgets/controls",
-      "model_module_version": "2.0.0",
-      "model_name": "HBoxModel",
-      "state": {
-       "_dom_classes": [],
-       "_model_module": "@jupyter-widgets/controls",
-       "_model_module_version": "2.0.0",
-       "_model_name": "HBoxModel",
-       "_view_count": null,
-       "_view_module": "@jupyter-widgets/controls",
-       "_view_module_version": "2.0.0",
-       "_view_name": "HBoxView",
-       "box_style": "",
-       "children": [
-        "IPY_MODEL_c161327a538e43c0929ce8642abeeb24",
-        "IPY_MODEL_8e45c520aa3143d39b6742243558972f",
-        "IPY_MODEL_27db548bef994a82ab3257751a463adb"
-       ],
-       "layout": "IPY_MODEL_a6057c207713450c9996c2f1161f95c6",
-       "tabbable": null,
-       "tooltip": null
-      }
-     },
-     "3322a56977c240bcab6a6477f75dcf09": {
-      "model_module": "@jupyter-widgets/controls",
-      "model_module_version": "2.0.0",
-      "model_name": "HBoxModel",
-      "state": {
-       "_dom_classes": [],
-       "_model_module": "@jupyter-widgets/controls",
-       "_model_module_version": "2.0.0",
-       "_model_name": "HBoxModel",
-       "_view_count": null,
-       "_view_module": "@jupyter-widgets/controls",
-       "_view_module_version": "2.0.0",
-       "_view_name": "HBoxView",
-       "box_style": "",
-       "children": [
-        "IPY_MODEL_4d03483bfb5744a38f9b28c77b708a63",
-        "IPY_MODEL_393a6c4436e94f509291740a09199d20",
-        "IPY_MODEL_f46e567cfe954e7eb2ada0c7dbab31c8"
-       ],
-       "layout": "IPY_MODEL_4ea6ba8ae0f44b40855be5a318149803",
-       "tabbable": null,
-       "tooltip": null
-      }
-     },
-     "3939349e00374add8c444d389add9bc5": {
-      "model_module": "@jupyter-widgets/base",
-      "model_module_version": "2.0.0",
-      "model_name": "LayoutModel",
-      "state": {
-       "_model_module": "@jupyter-widgets/base",
-       "_model_module_version": "2.0.0",
-       "_model_name": "LayoutModel",
-       "_view_count": null,
-       "_view_module": "@jupyter-widgets/base",
-       "_view_module_version": "2.0.0",
-       "_view_name": "LayoutView",
-       "align_content": null,
-       "align_items": null,
-       "align_self": null,
-       "border_bottom": null,
-       "border_left": null,
-       "border_right": null,
-       "border_top": null,
-       "bottom": null,
-       "display": null,
-       "flex": null,
-       "flex_flow": null,
-       "grid_area": null,
-       "grid_auto_columns": null,
-       "grid_auto_flow": null,
-       "grid_auto_rows": null,
-       "grid_column": null,
-       "grid_gap": null,
-       "grid_row": null,
-       "grid_template_areas": null,
-       "grid_template_columns": null,
-       "grid_template_rows": null,
-       "height": null,
-       "justify_content": null,
-       "justify_items": null,
-       "left": null,
-       "margin": null,
-       "max_height": null,
-       "max_width": null,
-       "min_height": null,
-       "min_width": null,
-       "object_fit": null,
-       "object_position": null,
-       "order": null,
-       "overflow": null,
-       "padding": null,
-       "right": null,
-       "top": null,
-       "visibility": null,
-       "width": null
-      }
-     },
-     "393a6c4436e94f509291740a09199d20": {
-      "model_module": "@jupyter-widgets/controls",
-      "model_module_version": "2.0.0",
-      "model_name": "FloatProgressModel",
-      "state": {
-       "_dom_classes": [],
-       "_model_module": "@jupyter-widgets/controls",
-       "_model_module_version": "2.0.0",
-       "_model_name": "FloatProgressModel",
-       "_view_count": null,
-       "_view_module": "@jupyter-widgets/controls",
-       "_view_module_version": "2.0.0",
-       "_view_name": "ProgressView",
-       "bar_style": "",
-       "description": "",
-       "description_allow_html": false,
-       "layout": "IPY_MODEL_bd6bb200c0d34dd590fb398cb0251286",
-       "max": 1.0,
-       "min": 0.0,
-       "orientation": "horizontal",
-       "style": "IPY_MODEL_920323c14d314a2c88fbb72a26702001",
-       "tabbable": null,
-       "tooltip": null,
-       "value": 1.0
-      }
-     },
-     "4d03483bfb5744a38f9b28c77b708a63": {
-      "model_module": "@jupyter-widgets/controls",
-      "model_module_version": "2.0.0",
-      "model_name": "HTMLModel",
-      "state": {
-       "_dom_classes": [],
-       "_model_module": "@jupyter-widgets/controls",
-       "_model_module_version": "2.0.0",
-       "_model_name": "HTMLModel",
-       "_view_count": null,
-       "_view_module": "@jupyter-widgets/controls",
-       "_view_module_version": "2.0.0",
-       "_view_name": "HTMLView",
-       "description": "",
-       "description_allow_html": false,
-       "layout": "IPY_MODEL_3939349e00374add8c444d389add9bc5",
-       "placeholder": "​",
-       "style": "IPY_MODEL_efa372b1e2c64ca7b9dabe5a23c09c9b",
-       "tabbable": null,
-       "tooltip": null,
-       "value": "Sanity Checking DataLoader 0: 100%"
-      }
-     },
-     "4ea6ba8ae0f44b40855be5a318149803": {
-      "model_module": "@jupyter-widgets/base",
-      "model_module_version": "2.0.0",
-      "model_name": "LayoutModel",
-      "state": {
-       "_model_module": "@jupyter-widgets/base",
-       "_model_module_version": "2.0.0",
-       "_model_name": "LayoutModel",
-       "_view_count": null,
-       "_view_module": "@jupyter-widgets/base",
-       "_view_module_version": "2.0.0",
-       "_view_name": "LayoutView",
-       "align_content": null,
-       "align_items": null,
-       "align_self": null,
-       "border_bottom": null,
-       "border_left": null,
-       "border_right": null,
-       "border_top": null,
-       "bottom": null,
-       "display": "inline-flex",
-       "flex": null,
-       "flex_flow": "row wrap",
-       "grid_area": null,
-       "grid_auto_columns": null,
-       "grid_auto_flow": null,
-       "grid_auto_rows": null,
-       "grid_column": null,
-       "grid_gap": null,
-       "grid_row": null,
-       "grid_template_areas": null,
-       "grid_template_columns": null,
-       "grid_template_rows": null,
-       "height": null,
-       "justify_content": null,
-       "justify_items": null,
-       "left": null,
-       "margin": null,
-       "max_height": null,
-       "max_width": null,
-       "min_height": null,
-       "min_width": null,
-       "object_fit": null,
-       "object_position": null,
-       "order": null,
-       "overflow": null,
-       "padding": null,
-       "right": null,
-       "top": null,
-       "visibility": "hidden",
-       "width": "100%"
-      }
-     },
-     "5b20b165d57a416eaae11341c9fc3e45": {
-      "model_module": "@jupyter-widgets/base",
-      "model_module_version": "2.0.0",
-      "model_name": "LayoutModel",
-      "state": {
-       "_model_module": "@jupyter-widgets/base",
-       "_model_module_version": "2.0.0",
-       "_model_name": "LayoutModel",
-       "_view_count": null,
-       "_view_module": "@jupyter-widgets/base",
-       "_view_module_version": "2.0.0",
-       "_view_name": "LayoutView",
-       "align_content": null,
-       "align_items": null,
-       "align_self": null,
-       "border_bottom": null,
-       "border_left": null,
-       "border_right": null,
-       "border_top": null,
-       "bottom": null,
-       "display": null,
-       "flex": null,
-       "flex_flow": null,
-       "grid_area": null,
-       "grid_auto_columns": null,
-       "grid_auto_flow": null,
-       "grid_auto_rows": null,
-       "grid_column": null,
-       "grid_gap": null,
-       "grid_row": null,
-       "grid_template_areas": null,
-       "grid_template_columns": null,
-       "grid_template_rows": null,
-       "height": null,
-       "justify_content": null,
-       "justify_items": null,
-       "left": null,
-       "margin": null,
-       "max_height": null,
-       "max_width": null,
-       "min_height": null,
-       "min_width": null,
-       "object_fit": null,
-       "object_position": null,
-       "order": null,
-       "overflow": null,
-       "padding": null,
-       "right": null,
-       "top": null,
-       "visibility": null,
-       "width": null
-      }
-     },
-     "5d5afbf915594a428cb7f5ac06d11820": {
-      "model_module": "@jupyter-widgets/controls",
-      "model_module_version": "2.0.0",
-      "model_name": "HTMLStyleModel",
-      "state": {
-       "_model_module": "@jupyter-widgets/controls",
-       "_model_module_version": "2.0.0",
-       "_model_name": "HTMLStyleModel",
-       "_view_count": null,
-       "_view_module": "@jupyter-widgets/base",
-       "_view_module_version": "2.0.0",
-       "_view_name": "StyleView",
-       "background": null,
-       "description_width": "",
-       "font_size": null,
-       "text_color": null
-      }
-     },
-     "69c8f90bfed34a9eb40759602d08c8b4": {
-      "model_module": "@jupyter-widgets/controls",
-      "model_module_version": "2.0.0",
-      "model_name": "ProgressStyleModel",
-      "state": {
-       "_model_module": "@jupyter-widgets/controls",
-       "_model_module_version": "2.0.0",
-       "_model_name": "ProgressStyleModel",
-       "_view_count": null,
-       "_view_module": "@jupyter-widgets/base",
-       "_view_module_version": "2.0.0",
-       "_view_name": "StyleView",
-       "bar_color": null,
-       "description_width": ""
-      }
-     },
-     "6d0070fc1e1840fc8d3d630b01a45ba6": {
-      "model_module": "@jupyter-widgets/base",
-      "model_module_version": "2.0.0",
-      "model_name": "LayoutModel",
-      "state": {
-       "_model_module": "@jupyter-widgets/base",
-       "_model_module_version": "2.0.0",
-       "_model_name": "LayoutModel",
-       "_view_count": null,
-       "_view_module": "@jupyter-widgets/base",
-       "_view_module_version": "2.0.0",
-       "_view_name": "LayoutView",
-       "align_content": null,
-       "align_items": null,
-       "align_self": null,
-       "border_bottom": null,
-       "border_left": null,
-       "border_right": null,
-       "border_top": null,
-       "bottom": null,
-       "display": null,
-       "flex": null,
-       "flex_flow": null,
-       "grid_area": null,
-       "grid_auto_columns": null,
-       "grid_auto_flow": null,
-       "grid_auto_rows": null,
-       "grid_column": null,
-       "grid_gap": null,
-       "grid_row": null,
-       "grid_template_areas": null,
-       "grid_template_columns": null,
-       "grid_template_rows": null,
-       "height": null,
-       "justify_content": null,
-       "justify_items": null,
-       "left": null,
-       "margin": null,
-       "max_height": null,
-       "max_width": null,
-       "min_height": null,
-       "min_width": null,
-       "object_fit": null,
-       "object_position": null,
-       "order": null,
-       "overflow": null,
-       "padding": null,
-       "right": null,
-       "top": null,
-       "visibility": null,
-       "width": null
-      }
-     },
-     "73d6e43c7fab47398cbf406c253c5a28": {
-      "model_module": "@jupyter-widgets/controls",
-      "model_module_version": "2.0.0",
-      "model_name": "ProgressStyleModel",
-      "state": {
-       "_model_module": "@jupyter-widgets/controls",
-       "_model_module_version": "2.0.0",
-       "_model_name": "ProgressStyleModel",
-       "_view_count": null,
-       "_view_module": "@jupyter-widgets/base",
-       "_view_module_version": "2.0.0",
-       "_view_name": "StyleView",
-       "bar_color": null,
-       "description_width": ""
-      }
-     },
-     "7f4f50c98ea94596bb5e289554278b6f": {
-      "model_module": "@jupyter-widgets/base",
-      "model_module_version": "2.0.0",
-      "model_name": "LayoutModel",
-      "state": {
-       "_model_module": "@jupyter-widgets/base",
-       "_model_module_version": "2.0.0",
-       "_model_name": "LayoutModel",
-       "_view_count": null,
-       "_view_module": "@jupyter-widgets/base",
-       "_view_module_version": "2.0.0",
-       "_view_name": "LayoutView",
-       "align_content": null,
-       "align_items": null,
-       "align_self": null,
-       "border_bottom": null,
-       "border_left": null,
-       "border_right": null,
-       "border_top": null,
-       "bottom": null,
-       "display": "inline-flex",
-       "flex": null,
-       "flex_flow": "row wrap",
-       "grid_area": null,
-       "grid_auto_columns": null,
-       "grid_auto_flow": null,
-       "grid_auto_rows": null,
-       "grid_column": null,
-       "grid_gap": null,
-       "grid_row": null,
-       "grid_template_areas": null,
-       "grid_template_columns": null,
-       "grid_template_rows": null,
-       "height": null,
-       "justify_content": null,
-       "justify_items": null,
-       "left": null,
-       "margin": null,
-       "max_height": null,
-       "max_width": null,
-       "min_height": null,
-       "min_width": null,
-       "object_fit": null,
-       "object_position": null,
-       "order": null,
-       "overflow": null,
-       "padding": null,
-       "right": null,
-       "top": null,
-       "visibility": null,
-       "width": "100%"
-      }
-     },
-     "8373e78ee9714064b962b65bc00ad3b2": {
-      "model_module": "@jupyter-widgets/controls",
-      "model_module_version": "2.0.0",
-      "model_name": "HBoxModel",
-      "state": {
-       "_dom_classes": [],
-       "_model_module": "@jupyter-widgets/controls",
-       "_model_module_version": "2.0.0",
-       "_model_name": "HBoxModel",
-       "_view_count": null,
-       "_view_module": "@jupyter-widgets/controls",
-       "_view_module_version": "2.0.0",
-       "_view_name": "HBoxView",
-       "box_style": "",
-       "children": [
-        "IPY_MODEL_172627a4ebda498d9bddb4d97e613868",
-        "IPY_MODEL_a6df8f6bf5bf4d1f89139b959b17c005",
-        "IPY_MODEL_c7b4383a827049a49b527a3aa253faa5"
-       ],
-       "layout": "IPY_MODEL_7f4f50c98ea94596bb5e289554278b6f",
-       "tabbable": null,
-       "tooltip": null
-      }
-     },
-     "8e4439e2cc0d4810a314c1ea1b74a80c": {
-      "model_module": "@jupyter-widgets/base",
-      "model_module_version": "2.0.0",
-      "model_name": "LayoutModel",
-      "state": {
-       "_model_module": "@jupyter-widgets/base",
-       "_model_module_version": "2.0.0",
-       "_model_name": "LayoutModel",
-       "_view_count": null,
-       "_view_module": "@jupyter-widgets/base",
-       "_view_module_version": "2.0.0",
-       "_view_name": "LayoutView",
-       "align_content": null,
-       "align_items": null,
-       "align_self": null,
-       "border_bottom": null,
-       "border_left": null,
-       "border_right": null,
-       "border_top": null,
-       "bottom": null,
-       "display": null,
-       "flex": "2",
-       "flex_flow": null,
-       "grid_area": null,
-       "grid_auto_columns": null,
-       "grid_auto_flow": null,
-       "grid_auto_rows": null,
-       "grid_column": null,
-       "grid_gap": null,
-       "grid_row": null,
-       "grid_template_areas": null,
-       "grid_template_columns": null,
-       "grid_template_rows": null,
-       "height": null,
-       "justify_content": null,
-       "justify_items": null,
-       "left": null,
-       "margin": null,
-       "max_height": null,
-       "max_width": null,
-       "min_height": null,
-       "min_width": null,
-       "object_fit": null,
-       "object_position": null,
-       "order": null,
-       "overflow": null,
-       "padding": null,
-       "right": null,
-       "top": null,
-       "visibility": null,
-       "width": null
-      }
-     },
-     "8e45c520aa3143d39b6742243558972f": {
-      "model_module": "@jupyter-widgets/controls",
-      "model_module_version": "2.0.0",
-      "model_name": "FloatProgressModel",
-      "state": {
-       "_dom_classes": [],
-       "_model_module": "@jupyter-widgets/controls",
-       "_model_module_version": "2.0.0",
-       "_model_name": "FloatProgressModel",
-       "_view_count": null,
-       "_view_module": "@jupyter-widgets/controls",
-       "_view_module_version": "2.0.0",
-       "_view_name": "ProgressView",
-       "bar_style": "",
-       "description": "",
-       "description_allow_html": false,
-       "layout": "IPY_MODEL_010d42663fea49829fa788f1ffebfd1b",
-       "max": 1.0,
-       "min": 0.0,
-       "orientation": "horizontal",
-       "style": "IPY_MODEL_73d6e43c7fab47398cbf406c253c5a28",
-       "tabbable": null,
-       "tooltip": null,
-       "value": 1.0
-      }
-     },
-     "920323c14d314a2c88fbb72a26702001": {
-      "model_module": "@jupyter-widgets/controls",
-      "model_module_version": "2.0.0",
-      "model_name": "ProgressStyleModel",
-      "state": {
-       "_model_module": "@jupyter-widgets/controls",
-       "_model_module_version": "2.0.0",
-       "_model_name": "ProgressStyleModel",
-       "_view_count": null,
-       "_view_module": "@jupyter-widgets/base",
-       "_view_module_version": "2.0.0",
-       "_view_name": "StyleView",
-       "bar_color": null,
-       "description_width": ""
-      }
-     },
-     "a14fcd9217fb4bb982f0d0f3587a3145": {
-      "model_module": "@jupyter-widgets/controls",
-      "model_module_version": "2.0.0",
-      "model_name": "HTMLStyleModel",
-      "state": {
-       "_model_module": "@jupyter-widgets/controls",
-       "_model_module_version": "2.0.0",
-       "_model_name": "HTMLStyleModel",
-       "_view_count": null,
-       "_view_module": "@jupyter-widgets/base",
-       "_view_module_version": "2.0.0",
-       "_view_name": "StyleView",
-       "background": null,
-       "description_width": "",
-       "font_size": null,
-       "text_color": null
-      }
-     },
-     "a6057c207713450c9996c2f1161f95c6": {
-      "model_module": "@jupyter-widgets/base",
-      "model_module_version": "2.0.0",
-      "model_name": "LayoutModel",
-      "state": {
-       "_model_module": "@jupyter-widgets/base",
-       "_model_module_version": "2.0.0",
-       "_model_name": "LayoutModel",
-       "_view_count": null,
-       "_view_module": "@jupyter-widgets/base",
-       "_view_module_version": "2.0.0",
-       "_view_name": "LayoutView",
-       "align_content": null,
-       "align_items": null,
-       "align_self": null,
-       "border_bottom": null,
-       "border_left": null,
-       "border_right": null,
-       "border_top": null,
-       "bottom": null,
-       "display": "inline-flex",
-       "flex": null,
-       "flex_flow": "row wrap",
-       "grid_area": null,
-       "grid_auto_columns": null,
-       "grid_auto_flow": null,
-       "grid_auto_rows": null,
-       "grid_column": null,
-       "grid_gap": null,
-       "grid_row": null,
-       "grid_template_areas": null,
-       "grid_template_columns": null,
-       "grid_template_rows": null,
-       "height": null,
-       "justify_content": null,
-       "justify_items": null,
-       "left": null,
-       "margin": null,
-       "max_height": null,
-       "max_width": null,
-       "min_height": null,
-       "min_width": null,
-       "object_fit": null,
-       "object_position": null,
-       "order": null,
-       "overflow": null,
-       "padding": null,
-       "right": null,
-       "top": null,
-       "visibility": "hidden",
-       "width": "100%"
-      }
-     },
-     "a6df8f6bf5bf4d1f89139b959b17c005": {
+     "2ac84d8b66d341d3929baf2af239b0fb": {
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
       "model_name": "FloatProgressModel",
@@ -4270,170 +3598,43 @@
        "bar_style": "success",
        "description": "",
        "description_allow_html": false,
-       "layout": "IPY_MODEL_8e4439e2cc0d4810a314c1ea1b74a80c",
+       "layout": "IPY_MODEL_ffde79faa4e2422b9c160b407e840c96",
        "max": 1.0,
        "min": 0.0,
        "orientation": "horizontal",
-       "style": "IPY_MODEL_69c8f90bfed34a9eb40759602d08c8b4",
+       "style": "IPY_MODEL_bafb55a0f61246b5bdd42c43108b0b3b",
        "tabbable": null,
        "tooltip": null,
        "value": 1.0
       }
      },
-     "bd6bb200c0d34dd590fb398cb0251286": {
-      "model_module": "@jupyter-widgets/base",
-      "model_module_version": "2.0.0",
-      "model_name": "LayoutModel",
-      "state": {
-       "_model_module": "@jupyter-widgets/base",
-       "_model_module_version": "2.0.0",
-       "_model_name": "LayoutModel",
-       "_view_count": null,
-       "_view_module": "@jupyter-widgets/base",
-       "_view_module_version": "2.0.0",
-       "_view_name": "LayoutView",
-       "align_content": null,
-       "align_items": null,
-       "align_self": null,
-       "border_bottom": null,
-       "border_left": null,
-       "border_right": null,
-       "border_top": null,
-       "bottom": null,
-       "display": null,
-       "flex": "2",
-       "flex_flow": null,
-       "grid_area": null,
-       "grid_auto_columns": null,
-       "grid_auto_flow": null,
-       "grid_auto_rows": null,
-       "grid_column": null,
-       "grid_gap": null,
-       "grid_row": null,
-       "grid_template_areas": null,
-       "grid_template_columns": null,
-       "grid_template_rows": null,
-       "height": null,
-       "justify_content": null,
-       "justify_items": null,
-       "left": null,
-       "margin": null,
-       "max_height": null,
-       "max_width": null,
-       "min_height": null,
-       "min_width": null,
-       "object_fit": null,
-       "object_position": null,
-       "order": null,
-       "overflow": null,
-       "padding": null,
-       "right": null,
-       "top": null,
-       "visibility": null,
-       "width": null
-      }
-     },
-     "c161327a538e43c0929ce8642abeeb24": {
+     "2e39cf8e47a243388f8aaa37cc9831d3": {
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
-      "model_name": "HTMLModel",
+      "model_name": "FloatProgressModel",
       "state": {
        "_dom_classes": [],
        "_model_module": "@jupyter-widgets/controls",
        "_model_module_version": "2.0.0",
-       "_model_name": "HTMLModel",
+       "_model_name": "FloatProgressModel",
        "_view_count": null,
        "_view_module": "@jupyter-widgets/controls",
        "_view_module_version": "2.0.0",
-       "_view_name": "HTMLView",
+       "_view_name": "ProgressView",
+       "bar_style": "",
        "description": "",
        "description_allow_html": false,
-       "layout": "IPY_MODEL_5b20b165d57a416eaae11341c9fc3e45",
-       "placeholder": "​",
-       "style": "IPY_MODEL_d6f285f5a69e4710bff141e9321acc78",
+       "layout": "IPY_MODEL_20f1df79aa704852bcf5e7ec1048c429",
+       "max": 1.0,
+       "min": 0.0,
+       "orientation": "horizontal",
+       "style": "IPY_MODEL_8b8a237967954b69aa6e9c190f95a1fd",
        "tabbable": null,
        "tooltip": null,
-       "value": "Validation DataLoader 0: 100%"
+       "value": 1.0
       }
      },
-     "c7b4383a827049a49b527a3aa253faa5": {
-      "model_module": "@jupyter-widgets/controls",
-      "model_module_version": "2.0.0",
-      "model_name": "HTMLModel",
-      "state": {
-       "_dom_classes": [],
-       "_model_module": "@jupyter-widgets/controls",
-       "_model_module_version": "2.0.0",
-       "_model_name": "HTMLModel",
-       "_view_count": null,
-       "_view_module": "@jupyter-widgets/controls",
-       "_view_module_version": "2.0.0",
-       "_view_name": "HTMLView",
-       "description": "",
-       "description_allow_html": false,
-       "layout": "IPY_MODEL_2b6ad57bade04dadb1850920cf085ddc",
-       "placeholder": "​",
-       "style": "IPY_MODEL_e4eb1e517ab34a72a1241599137e64b1",
-       "tabbable": null,
-       "tooltip": null,
-       "value": " 34/34 [00:48&lt;00:00,  0.70it/s, v_num=0, train_loss_step=0.292, train_acc_step=0.377, val_loss=0.306, val_acc=0.334, train_loss_epoch=0.340, train_acc_epoch=0.326]"
-      }
-     },
-     "d6f285f5a69e4710bff141e9321acc78": {
-      "model_module": "@jupyter-widgets/controls",
-      "model_module_version": "2.0.0",
-      "model_name": "HTMLStyleModel",
-      "state": {
-       "_model_module": "@jupyter-widgets/controls",
-       "_model_module_version": "2.0.0",
-       "_model_name": "HTMLStyleModel",
-       "_view_count": null,
-       "_view_module": "@jupyter-widgets/base",
-       "_view_module_version": "2.0.0",
-       "_view_name": "StyleView",
-       "background": null,
-       "description_width": "",
-       "font_size": null,
-       "text_color": null
-      }
-     },
-     "e07169f1cbe144afb773e0f51629dc9b": {
-      "model_module": "@jupyter-widgets/controls",
-      "model_module_version": "2.0.0",
-      "model_name": "HTMLStyleModel",
-      "state": {
-       "_model_module": "@jupyter-widgets/controls",
-       "_model_module_version": "2.0.0",
-       "_model_name": "HTMLStyleModel",
-       "_view_count": null,
-       "_view_module": "@jupyter-widgets/base",
-       "_view_module_version": "2.0.0",
-       "_view_name": "StyleView",
-       "background": null,
-       "description_width": "",
-       "font_size": null,
-       "text_color": null
-      }
-     },
-     "e4eb1e517ab34a72a1241599137e64b1": {
-      "model_module": "@jupyter-widgets/controls",
-      "model_module_version": "2.0.0",
-      "model_name": "HTMLStyleModel",
-      "state": {
-       "_model_module": "@jupyter-widgets/controls",
-       "_model_module_version": "2.0.0",
-       "_model_name": "HTMLStyleModel",
-       "_view_count": null,
-       "_view_module": "@jupyter-widgets/base",
-       "_view_module_version": "2.0.0",
-       "_view_name": "StyleView",
-       "background": null,
-       "description_width": "",
-       "font_size": null,
-       "text_color": null
-      }
-     },
-     "e73092d7b8c34eb68263f6a0628c6219": {
+     "3880dd71ae2a480e8c09d40455ba149d": {
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
       "model_name": "LayoutModel",
@@ -4486,7 +3687,408 @@
        "width": null
       }
      },
-     "efa372b1e2c64ca7b9dabe5a23c09c9b": {
+     "3e5a2c2880a944bca9b7db621a7110ec": {
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "model_name": "LayoutModel",
+      "state": {
+       "_model_module": "@jupyter-widgets/base",
+       "_model_module_version": "2.0.0",
+       "_model_name": "LayoutModel",
+       "_view_count": null,
+       "_view_module": "@jupyter-widgets/base",
+       "_view_module_version": "2.0.0",
+       "_view_name": "LayoutView",
+       "align_content": null,
+       "align_items": null,
+       "align_self": null,
+       "border_bottom": null,
+       "border_left": null,
+       "border_right": null,
+       "border_top": null,
+       "bottom": null,
+       "display": null,
+       "flex": null,
+       "flex_flow": null,
+       "grid_area": null,
+       "grid_auto_columns": null,
+       "grid_auto_flow": null,
+       "grid_auto_rows": null,
+       "grid_column": null,
+       "grid_gap": null,
+       "grid_row": null,
+       "grid_template_areas": null,
+       "grid_template_columns": null,
+       "grid_template_rows": null,
+       "height": null,
+       "justify_content": null,
+       "justify_items": null,
+       "left": null,
+       "margin": null,
+       "max_height": null,
+       "max_width": null,
+       "min_height": null,
+       "min_width": null,
+       "object_fit": null,
+       "object_position": null,
+       "order": null,
+       "overflow": null,
+       "padding": null,
+       "right": null,
+       "top": null,
+       "visibility": null,
+       "width": null
+      }
+     },
+     "43d56b112721421c8ec803fc0c7d1028": {
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "model_name": "LayoutModel",
+      "state": {
+       "_model_module": "@jupyter-widgets/base",
+       "_model_module_version": "2.0.0",
+       "_model_name": "LayoutModel",
+       "_view_count": null,
+       "_view_module": "@jupyter-widgets/base",
+       "_view_module_version": "2.0.0",
+       "_view_name": "LayoutView",
+       "align_content": null,
+       "align_items": null,
+       "align_self": null,
+       "border_bottom": null,
+       "border_left": null,
+       "border_right": null,
+       "border_top": null,
+       "bottom": null,
+       "display": null,
+       "flex": "2",
+       "flex_flow": null,
+       "grid_area": null,
+       "grid_auto_columns": null,
+       "grid_auto_flow": null,
+       "grid_auto_rows": null,
+       "grid_column": null,
+       "grid_gap": null,
+       "grid_row": null,
+       "grid_template_areas": null,
+       "grid_template_columns": null,
+       "grid_template_rows": null,
+       "height": null,
+       "justify_content": null,
+       "justify_items": null,
+       "left": null,
+       "margin": null,
+       "max_height": null,
+       "max_width": null,
+       "min_height": null,
+       "min_width": null,
+       "object_fit": null,
+       "object_position": null,
+       "order": null,
+       "overflow": null,
+       "padding": null,
+       "right": null,
+       "top": null,
+       "visibility": null,
+       "width": null
+      }
+     },
+     "453dbfd4abc844dfa27a45f613dfd00b": {
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "model_name": "HTMLModel",
+      "state": {
+       "_dom_classes": [],
+       "_model_module": "@jupyter-widgets/controls",
+       "_model_module_version": "2.0.0",
+       "_model_name": "HTMLModel",
+       "_view_count": null,
+       "_view_module": "@jupyter-widgets/controls",
+       "_view_module_version": "2.0.0",
+       "_view_name": "HTMLView",
+       "description": "",
+       "description_allow_html": false,
+       "layout": "IPY_MODEL_517ba2501ca14174a455e118db59a776",
+       "placeholder": "​",
+       "style": "IPY_MODEL_e0284d194ecc4fb1b943805832e268dc",
+       "tabbable": null,
+       "tooltip": null,
+       "value": " 2/2 [00:01&lt;00:00,  1.92it/s]"
+      }
+     },
+     "5048e110c6f24d0f9d7e14dbbffb0805": {
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "model_name": "HBoxModel",
+      "state": {
+       "_dom_classes": [],
+       "_model_module": "@jupyter-widgets/controls",
+       "_model_module_version": "2.0.0",
+       "_model_name": "HBoxModel",
+       "_view_count": null,
+       "_view_module": "@jupyter-widgets/controls",
+       "_view_module_version": "2.0.0",
+       "_view_name": "HBoxView",
+       "box_style": "",
+       "children": [
+        "IPY_MODEL_e446e9253b5a4a77af9d99c61f0fc4cb",
+        "IPY_MODEL_2e39cf8e47a243388f8aaa37cc9831d3",
+        "IPY_MODEL_453dbfd4abc844dfa27a45f613dfd00b"
+       ],
+       "layout": "IPY_MODEL_9cf184d208044229b9dcae4d1810cbf1",
+       "tabbable": null,
+       "tooltip": null
+      }
+     },
+     "517ba2501ca14174a455e118db59a776": {
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "model_name": "LayoutModel",
+      "state": {
+       "_model_module": "@jupyter-widgets/base",
+       "_model_module_version": "2.0.0",
+       "_model_name": "LayoutModel",
+       "_view_count": null,
+       "_view_module": "@jupyter-widgets/base",
+       "_view_module_version": "2.0.0",
+       "_view_name": "LayoutView",
+       "align_content": null,
+       "align_items": null,
+       "align_self": null,
+       "border_bottom": null,
+       "border_left": null,
+       "border_right": null,
+       "border_top": null,
+       "bottom": null,
+       "display": null,
+       "flex": null,
+       "flex_flow": null,
+       "grid_area": null,
+       "grid_auto_columns": null,
+       "grid_auto_flow": null,
+       "grid_auto_rows": null,
+       "grid_column": null,
+       "grid_gap": null,
+       "grid_row": null,
+       "grid_template_areas": null,
+       "grid_template_columns": null,
+       "grid_template_rows": null,
+       "height": null,
+       "justify_content": null,
+       "justify_items": null,
+       "left": null,
+       "margin": null,
+       "max_height": null,
+       "max_width": null,
+       "min_height": null,
+       "min_width": null,
+       "object_fit": null,
+       "object_position": null,
+       "order": null,
+       "overflow": null,
+       "padding": null,
+       "right": null,
+       "top": null,
+       "visibility": null,
+       "width": null
+      }
+     },
+     "57b5446639934c899bd3f97c0427696a": {
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "model_name": "HBoxModel",
+      "state": {
+       "_dom_classes": [],
+       "_model_module": "@jupyter-widgets/controls",
+       "_model_module_version": "2.0.0",
+       "_model_name": "HBoxModel",
+       "_view_count": null,
+       "_view_module": "@jupyter-widgets/controls",
+       "_view_module_version": "2.0.0",
+       "_view_name": "HBoxView",
+       "box_style": "",
+       "children": [
+        "IPY_MODEL_ea58fb4dfce84a09bfb0ff4f37cf2444",
+        "IPY_MODEL_2ac84d8b66d341d3929baf2af239b0fb",
+        "IPY_MODEL_5964849bd33e4da5b5eda404662b2b6a"
+       ],
+       "layout": "IPY_MODEL_c9f35afb5ebe43b798469ed59b64de4c",
+       "tabbable": null,
+       "tooltip": null
+      }
+     },
+     "5964849bd33e4da5b5eda404662b2b6a": {
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "model_name": "HTMLModel",
+      "state": {
+       "_dom_classes": [],
+       "_model_module": "@jupyter-widgets/controls",
+       "_model_module_version": "2.0.0",
+       "_model_name": "HTMLModel",
+       "_view_count": null,
+       "_view_module": "@jupyter-widgets/controls",
+       "_view_module_version": "2.0.0",
+       "_view_name": "HTMLView",
+       "description": "",
+       "description_allow_html": false,
+       "layout": "IPY_MODEL_3e5a2c2880a944bca9b7db621a7110ec",
+       "placeholder": "​",
+       "style": "IPY_MODEL_ffce3d6e80b44dfb88e2d92ffe735089",
+       "tabbable": null,
+       "tooltip": null,
+       "value": " 34/34 [01:02&lt;00:00,  0.54it/s, v_num=0, train_loss_step=0.292, train_acc_step=0.377, val_loss=0.306, val_acc=0.334, train_loss_epoch=0.340, train_acc_epoch=0.326]"
+      }
+     },
+     "5b0856ebc1a0408ba23af2ec493a5b47": {
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "model_name": "LayoutModel",
+      "state": {
+       "_model_module": "@jupyter-widgets/base",
+       "_model_module_version": "2.0.0",
+       "_model_name": "LayoutModel",
+       "_view_count": null,
+       "_view_module": "@jupyter-widgets/base",
+       "_view_module_version": "2.0.0",
+       "_view_name": "LayoutView",
+       "align_content": null,
+       "align_items": null,
+       "align_self": null,
+       "border_bottom": null,
+       "border_left": null,
+       "border_right": null,
+       "border_top": null,
+       "bottom": null,
+       "display": null,
+       "flex": null,
+       "flex_flow": null,
+       "grid_area": null,
+       "grid_auto_columns": null,
+       "grid_auto_flow": null,
+       "grid_auto_rows": null,
+       "grid_column": null,
+       "grid_gap": null,
+       "grid_row": null,
+       "grid_template_areas": null,
+       "grid_template_columns": null,
+       "grid_template_rows": null,
+       "height": null,
+       "justify_content": null,
+       "justify_items": null,
+       "left": null,
+       "margin": null,
+       "max_height": null,
+       "max_width": null,
+       "min_height": null,
+       "min_width": null,
+       "object_fit": null,
+       "object_position": null,
+       "order": null,
+       "overflow": null,
+       "padding": null,
+       "right": null,
+       "top": null,
+       "visibility": null,
+       "width": null
+      }
+     },
+     "5db75ec51c6e4fff8fd0f690dfcafe0e": {
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "model_name": "LayoutModel",
+      "state": {
+       "_model_module": "@jupyter-widgets/base",
+       "_model_module_version": "2.0.0",
+       "_model_name": "LayoutModel",
+       "_view_count": null,
+       "_view_module": "@jupyter-widgets/base",
+       "_view_module_version": "2.0.0",
+       "_view_name": "LayoutView",
+       "align_content": null,
+       "align_items": null,
+       "align_self": null,
+       "border_bottom": null,
+       "border_left": null,
+       "border_right": null,
+       "border_top": null,
+       "bottom": null,
+       "display": "inline-flex",
+       "flex": null,
+       "flex_flow": "row wrap",
+       "grid_area": null,
+       "grid_auto_columns": null,
+       "grid_auto_flow": null,
+       "grid_auto_rows": null,
+       "grid_column": null,
+       "grid_gap": null,
+       "grid_row": null,
+       "grid_template_areas": null,
+       "grid_template_columns": null,
+       "grid_template_rows": null,
+       "height": null,
+       "justify_content": null,
+       "justify_items": null,
+       "left": null,
+       "margin": null,
+       "max_height": null,
+       "max_width": null,
+       "min_height": null,
+       "min_width": null,
+       "object_fit": null,
+       "object_position": null,
+       "order": null,
+       "overflow": null,
+       "padding": null,
+       "right": null,
+       "top": null,
+       "visibility": "hidden",
+       "width": "100%"
+      }
+     },
+     "6702cdbc94264387a48ac1db89952643": {
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "model_name": "ProgressStyleModel",
+      "state": {
+       "_model_module": "@jupyter-widgets/controls",
+       "_model_module_version": "2.0.0",
+       "_model_name": "ProgressStyleModel",
+       "_view_count": null,
+       "_view_module": "@jupyter-widgets/base",
+       "_view_module_version": "2.0.0",
+       "_view_name": "StyleView",
+       "bar_color": null,
+       "description_width": ""
+      }
+     },
+     "723ef24c07ca4a18bf3ee323050ec524": {
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "model_name": "FloatProgressModel",
+      "state": {
+       "_dom_classes": [],
+       "_model_module": "@jupyter-widgets/controls",
+       "_model_module_version": "2.0.0",
+       "_model_name": "FloatProgressModel",
+       "_view_count": null,
+       "_view_module": "@jupyter-widgets/controls",
+       "_view_module_version": "2.0.0",
+       "_view_name": "ProgressView",
+       "bar_style": "",
+       "description": "",
+       "description_allow_html": false,
+       "layout": "IPY_MODEL_43d56b112721421c8ec803fc0c7d1028",
+       "max": 1.0,
+       "min": 0.0,
+       "orientation": "horizontal",
+       "style": "IPY_MODEL_6702cdbc94264387a48ac1db89952643",
+       "tabbable": null,
+       "tooltip": null,
+       "value": 1.0
+      }
+     },
+     "84222cf46e964002b5509a0e6277e576": {
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
       "model_name": "HTMLStyleModel",
@@ -4504,7 +4106,311 @@
        "text_color": null
       }
      },
-     "f46e567cfe954e7eb2ada0c7dbab31c8": {
+     "85a2dc7830e8431481460f9f24d0d94a": {
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "model_name": "HBoxModel",
+      "state": {
+       "_dom_classes": [],
+       "_model_module": "@jupyter-widgets/controls",
+       "_model_module_version": "2.0.0",
+       "_model_name": "HBoxModel",
+       "_view_count": null,
+       "_view_module": "@jupyter-widgets/controls",
+       "_view_module_version": "2.0.0",
+       "_view_name": "HBoxView",
+       "box_style": "",
+       "children": [
+        "IPY_MODEL_2278a01cfbad4ad4b27d4004aa554956",
+        "IPY_MODEL_723ef24c07ca4a18bf3ee323050ec524",
+        "IPY_MODEL_066c701ddc0b409293b651a8851647ae"
+       ],
+       "layout": "IPY_MODEL_5db75ec51c6e4fff8fd0f690dfcafe0e",
+       "tabbable": null,
+       "tooltip": null
+      }
+     },
+     "8b8a237967954b69aa6e9c190f95a1fd": {
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "model_name": "ProgressStyleModel",
+      "state": {
+       "_model_module": "@jupyter-widgets/controls",
+       "_model_module_version": "2.0.0",
+       "_model_name": "ProgressStyleModel",
+       "_view_count": null,
+       "_view_module": "@jupyter-widgets/base",
+       "_view_module_version": "2.0.0",
+       "_view_name": "StyleView",
+       "bar_color": null,
+       "description_width": ""
+      }
+     },
+     "9cf184d208044229b9dcae4d1810cbf1": {
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "model_name": "LayoutModel",
+      "state": {
+       "_model_module": "@jupyter-widgets/base",
+       "_model_module_version": "2.0.0",
+       "_model_name": "LayoutModel",
+       "_view_count": null,
+       "_view_module": "@jupyter-widgets/base",
+       "_view_module_version": "2.0.0",
+       "_view_name": "LayoutView",
+       "align_content": null,
+       "align_items": null,
+       "align_self": null,
+       "border_bottom": null,
+       "border_left": null,
+       "border_right": null,
+       "border_top": null,
+       "bottom": null,
+       "display": "inline-flex",
+       "flex": null,
+       "flex_flow": "row wrap",
+       "grid_area": null,
+       "grid_auto_columns": null,
+       "grid_auto_flow": null,
+       "grid_auto_rows": null,
+       "grid_column": null,
+       "grid_gap": null,
+       "grid_row": null,
+       "grid_template_areas": null,
+       "grid_template_columns": null,
+       "grid_template_rows": null,
+       "height": null,
+       "justify_content": null,
+       "justify_items": null,
+       "left": null,
+       "margin": null,
+       "max_height": null,
+       "max_width": null,
+       "min_height": null,
+       "min_width": null,
+       "object_fit": null,
+       "object_position": null,
+       "order": null,
+       "overflow": null,
+       "padding": null,
+       "right": null,
+       "top": null,
+       "visibility": "hidden",
+       "width": "100%"
+      }
+     },
+     "9ef0bc1c3cb849769d9ed4ed5fb0b9db": {
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "model_name": "LayoutModel",
+      "state": {
+       "_model_module": "@jupyter-widgets/base",
+       "_model_module_version": "2.0.0",
+       "_model_name": "LayoutModel",
+       "_view_count": null,
+       "_view_module": "@jupyter-widgets/base",
+       "_view_module_version": "2.0.0",
+       "_view_name": "LayoutView",
+       "align_content": null,
+       "align_items": null,
+       "align_self": null,
+       "border_bottom": null,
+       "border_left": null,
+       "border_right": null,
+       "border_top": null,
+       "bottom": null,
+       "display": null,
+       "flex": null,
+       "flex_flow": null,
+       "grid_area": null,
+       "grid_auto_columns": null,
+       "grid_auto_flow": null,
+       "grid_auto_rows": null,
+       "grid_column": null,
+       "grid_gap": null,
+       "grid_row": null,
+       "grid_template_areas": null,
+       "grid_template_columns": null,
+       "grid_template_rows": null,
+       "height": null,
+       "justify_content": null,
+       "justify_items": null,
+       "left": null,
+       "margin": null,
+       "max_height": null,
+       "max_width": null,
+       "min_height": null,
+       "min_width": null,
+       "object_fit": null,
+       "object_position": null,
+       "order": null,
+       "overflow": null,
+       "padding": null,
+       "right": null,
+       "top": null,
+       "visibility": null,
+       "width": null
+      }
+     },
+     "a25e66298cc242bd98db16763703f14f": {
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "model_name": "LayoutModel",
+      "state": {
+       "_model_module": "@jupyter-widgets/base",
+       "_model_module_version": "2.0.0",
+       "_model_name": "LayoutModel",
+       "_view_count": null,
+       "_view_module": "@jupyter-widgets/base",
+       "_view_module_version": "2.0.0",
+       "_view_name": "LayoutView",
+       "align_content": null,
+       "align_items": null,
+       "align_self": null,
+       "border_bottom": null,
+       "border_left": null,
+       "border_right": null,
+       "border_top": null,
+       "bottom": null,
+       "display": null,
+       "flex": null,
+       "flex_flow": null,
+       "grid_area": null,
+       "grid_auto_columns": null,
+       "grid_auto_flow": null,
+       "grid_auto_rows": null,
+       "grid_column": null,
+       "grid_gap": null,
+       "grid_row": null,
+       "grid_template_areas": null,
+       "grid_template_columns": null,
+       "grid_template_rows": null,
+       "height": null,
+       "justify_content": null,
+       "justify_items": null,
+       "left": null,
+       "margin": null,
+       "max_height": null,
+       "max_width": null,
+       "min_height": null,
+       "min_width": null,
+       "object_fit": null,
+       "object_position": null,
+       "order": null,
+       "overflow": null,
+       "padding": null,
+       "right": null,
+       "top": null,
+       "visibility": null,
+       "width": null
+      }
+     },
+     "bafb55a0f61246b5bdd42c43108b0b3b": {
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "model_name": "ProgressStyleModel",
+      "state": {
+       "_model_module": "@jupyter-widgets/controls",
+       "_model_module_version": "2.0.0",
+       "_model_name": "ProgressStyleModel",
+       "_view_count": null,
+       "_view_module": "@jupyter-widgets/base",
+       "_view_module_version": "2.0.0",
+       "_view_name": "StyleView",
+       "bar_color": null,
+       "description_width": ""
+      }
+     },
+     "c9f35afb5ebe43b798469ed59b64de4c": {
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "model_name": "LayoutModel",
+      "state": {
+       "_model_module": "@jupyter-widgets/base",
+       "_model_module_version": "2.0.0",
+       "_model_name": "LayoutModel",
+       "_view_count": null,
+       "_view_module": "@jupyter-widgets/base",
+       "_view_module_version": "2.0.0",
+       "_view_name": "LayoutView",
+       "align_content": null,
+       "align_items": null,
+       "align_self": null,
+       "border_bottom": null,
+       "border_left": null,
+       "border_right": null,
+       "border_top": null,
+       "bottom": null,
+       "display": "inline-flex",
+       "flex": null,
+       "flex_flow": "row wrap",
+       "grid_area": null,
+       "grid_auto_columns": null,
+       "grid_auto_flow": null,
+       "grid_auto_rows": null,
+       "grid_column": null,
+       "grid_gap": null,
+       "grid_row": null,
+       "grid_template_areas": null,
+       "grid_template_columns": null,
+       "grid_template_rows": null,
+       "height": null,
+       "justify_content": null,
+       "justify_items": null,
+       "left": null,
+       "margin": null,
+       "max_height": null,
+       "max_width": null,
+       "min_height": null,
+       "min_width": null,
+       "object_fit": null,
+       "object_position": null,
+       "order": null,
+       "overflow": null,
+       "padding": null,
+       "right": null,
+       "top": null,
+       "visibility": null,
+       "width": "100%"
+      }
+     },
+     "d8f77f6cceab42e08728b38204066333": {
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "model_name": "HTMLStyleModel",
+      "state": {
+       "_model_module": "@jupyter-widgets/controls",
+       "_model_module_version": "2.0.0",
+       "_model_name": "HTMLStyleModel",
+       "_view_count": null,
+       "_view_module": "@jupyter-widgets/base",
+       "_view_module_version": "2.0.0",
+       "_view_name": "StyleView",
+       "background": null,
+       "description_width": "",
+       "font_size": null,
+       "text_color": null
+      }
+     },
+     "e0284d194ecc4fb1b943805832e268dc": {
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "model_name": "HTMLStyleModel",
+      "state": {
+       "_model_module": "@jupyter-widgets/controls",
+       "_model_module_version": "2.0.0",
+       "_model_name": "HTMLStyleModel",
+       "_view_count": null,
+       "_view_module": "@jupyter-widgets/base",
+       "_view_module_version": "2.0.0",
+       "_view_name": "StyleView",
+       "background": null,
+       "description_width": "",
+       "font_size": null,
+       "text_color": null
+      }
+     },
+     "e446e9253b5a4a77af9d99c61f0fc4cb": {
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
       "model_name": "HTMLModel",
@@ -4519,12 +4425,106 @@
        "_view_name": "HTMLView",
        "description": "",
        "description_allow_html": false,
-       "layout": "IPY_MODEL_2ab719b503cf4a86b057f483fcbf08a3",
+       "layout": "IPY_MODEL_3880dd71ae2a480e8c09d40455ba149d",
        "placeholder": "​",
-       "style": "IPY_MODEL_5d5afbf915594a428cb7f5ac06d11820",
+       "style": "IPY_MODEL_84222cf46e964002b5509a0e6277e576",
        "tabbable": null,
        "tooltip": null,
-       "value": " 2/2 [00:01&lt;00:00,  1.90it/s]"
+       "value": "Sanity Checking DataLoader 0: 100%"
+      }
+     },
+     "ea58fb4dfce84a09bfb0ff4f37cf2444": {
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "model_name": "HTMLModel",
+      "state": {
+       "_dom_classes": [],
+       "_model_module": "@jupyter-widgets/controls",
+       "_model_module_version": "2.0.0",
+       "_model_name": "HTMLModel",
+       "_view_count": null,
+       "_view_module": "@jupyter-widgets/controls",
+       "_view_module_version": "2.0.0",
+       "_view_name": "HTMLView",
+       "description": "",
+       "description_allow_html": false,
+       "layout": "IPY_MODEL_9ef0bc1c3cb849769d9ed4ed5fb0b9db",
+       "placeholder": "​",
+       "style": "IPY_MODEL_0c42ac2fbb9e46dd9c48454ae1226067",
+       "tabbable": null,
+       "tooltip": null,
+       "value": "Epoch 0: 100%"
+      }
+     },
+     "ffce3d6e80b44dfb88e2d92ffe735089": {
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "model_name": "HTMLStyleModel",
+      "state": {
+       "_model_module": "@jupyter-widgets/controls",
+       "_model_module_version": "2.0.0",
+       "_model_name": "HTMLStyleModel",
+       "_view_count": null,
+       "_view_module": "@jupyter-widgets/base",
+       "_view_module_version": "2.0.0",
+       "_view_name": "StyleView",
+       "background": null,
+       "description_width": "",
+       "font_size": null,
+       "text_color": null
+      }
+     },
+     "ffde79faa4e2422b9c160b407e840c96": {
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "model_name": "LayoutModel",
+      "state": {
+       "_model_module": "@jupyter-widgets/base",
+       "_model_module_version": "2.0.0",
+       "_model_name": "LayoutModel",
+       "_view_count": null,
+       "_view_module": "@jupyter-widgets/base",
+       "_view_module_version": "2.0.0",
+       "_view_name": "LayoutView",
+       "align_content": null,
+       "align_items": null,
+       "align_self": null,
+       "border_bottom": null,
+       "border_left": null,
+       "border_right": null,
+       "border_top": null,
+       "bottom": null,
+       "display": null,
+       "flex": "2",
+       "flex_flow": null,
+       "grid_area": null,
+       "grid_auto_columns": null,
+       "grid_auto_flow": null,
+       "grid_auto_rows": null,
+       "grid_column": null,
+       "grid_gap": null,
+       "grid_row": null,
+       "grid_template_areas": null,
+       "grid_template_columns": null,
+       "grid_template_rows": null,
+       "height": null,
+       "justify_content": null,
+       "justify_items": null,
+       "left": null,
+       "margin": null,
+       "max_height": null,
+       "max_width": null,
+       "min_height": null,
+       "min_width": null,
+       "object_fit": null,
+       "object_position": null,
+       "order": null,
+       "overflow": null,
+       "padding": null,
+       "right": null,
+       "top": null,
+       "visibility": null,
+       "width": null
       }
      }
     },
